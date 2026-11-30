@@ -41,7 +41,7 @@
       "references/russian-patterns.md": "62db0207de0987f0bd6a60127247590fe81451afbd5a6768c8ae0a2c65e34401"
     },
     "lidfly-agents": {
-      "SKILL.md": "3d1b4416cfd10e995a2159464df2601a2b4a333e8f6e551b23bc6c60de7586c7",
+      "SKILL.md": "25c34ec8223cd438e834b93d9c8cee5ccc3604cdbd3241958120b690cf3a10ef",
       "agents/openai.yaml": "87bc466a91160c0a66e564d37f3e64e12d4e8dfa40f3fc9c77fdc1fed9893d10"
     },
     "lidfly-connection-doctor": {
@@ -111,7 +111,7 @@
       "agents/openai.yaml": "27daf69d4bf7a2b832828e0552fb731781d518a9ff5c5cd4a16a326da6d91f5e"
     },
     "telegram-posting": {
-      "SKILL.md": "6cefcfaad075ba132939726655147b33462f6c0f62ec193338b2a71009cee579",
+      "SKILL.md": "16f5588a3fb8098c9ad734e0cdfde869e30495131935b3975fd12e35a849e250",
       "agents/openai.yaml": "9b9b27e91eac886f5043a73887126c474599e2bc152f251de7fedf9588318d42"
     },
     "video-article-writer": {
@@ -129,7 +129,7 @@
       "references/methodology.md": "ceef2bf25641f19691cab7b4b68f80e360a906175af8fcf9b4d8102dca0a5edb"
     },
     "vk-social-community": {
-      "SKILL.md": "b4cea2b32d23bf24de9a60bd8dc260fe0e99466a9b4ab26d3299215801696970",
+      "SKILL.md": "ab210a24e5c474d44b21d9c3439e61dd025855ae1786956065f61cc85c0d10e8",
       "agents/openai.yaml": "13b57a4668fb35086b24f4b4c19a131dee1edf7e2063198ebabb9d72ce1a1f4c"
     },
     "workspace-project-manager": {
