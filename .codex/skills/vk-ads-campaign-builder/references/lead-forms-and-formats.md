@@ -8,7 +8,14 @@
 [Banner](https://ads.vk.com/doc/api/resource/Banner).
 
 1. Разреши точный кабинет и проект. Вызови `vk_get_lead_forms`, покажи названия
-   и согласуй форму. Если её нет, пользователь создаёт форму в интерфейсе VK.
+   и согласуй форму. Если подходящей формы нет (и кабинет не manual `user_filter`),
+   подготовь новую через `vk_prepare_lead_form` (за один ответ собери все недостающие
+   поля: название, `first_screen_type`, компанию, заголовок, оффер, источник логотипа
+   PNG/JPEG до 5 МБ, `contact_fields`, `result_info`, `agreement.template_document`;
+   не подставляй числовой `content_id` баннера вместо `logo_id`). Предупреди, что
+   новая форма в VK создаётся сразу активной (`status=1`), получи подтверждение и
+   вызови `vk_create_lead_form` (с тем же `request_key` из `vk_prepare_lead_form`) — после обратного чтения переходи к выбору пакета по `next_call` (`vk_get_packages(objective="leadads", available_only=true)`), сохрани `goal_mode` пакета и передай `lead_form_id` в `vk_prepare_campaign`. Для кабинетов manual `user_filter` создание формы
+   через API недоступно — `vk_prepare_lead_form` вернёт локальную проверку и `write_available: false`, а форму пользователь создаёт в интерфейсе VK.
 2. Прочитай `vk_get_packages(objective="leadads", available_only=true)`.
    Для event 51 не передавай `priced_goal`: ID формы не является source_id.
 3. `vk_prepare_campaign(lead_form_id=...)` с одной стартовой группой. Сначала
@@ -45,8 +52,9 @@
 согласия: это разные роли. HTTP-строка `vk.com/leadads/form/...` не создаёт
 привязку — наблюдался отказ модерации `BAD_URLTYPE`.
 
-Создание самих форм и сплит-тест `lead_form_group` не поддержаны. Модерация и
-показы не гарантируются успешным созданием. Изменение объекта уже существующей
+Сплит-тест `lead_form_group` и альтернативные варианты `agreement.usage` (кроме
+`template_document`) не поддержаны; создание лид-форм закрыто для кабинетов manual
+`user_filter`. Модерация и показы не гарантируются успешным созданием. Изменение объекта уже существующей
 кампании VK отклоняет как `create_only_field` для `ad_object_type/ad_object_id`
 (проверка 26.10.2026): создавай новую кампанию с `lead_form_id`. Новая группа
 наследует форму кампании; связь проверяется через `_ad_group_ids__in`. Явный
