@@ -41,7 +41,7 @@
       "references/russian-patterns.md": "62db0207de0987f0bd6a60127247590fe81451afbd5a6768c8ae0a2c65e34401"
     },
     "lidfly-agents": {
-      "SKILL.md": "25c34ec8223cd438e834b93d9c8cee5ccc3604cdbd3241958120b690cf3a10ef",
+      "SKILL.md": "d1ac0f0cd62087d2de6a9eac2d12aeb6b0c5ca4e2f0d4e50e4b5964b6385b0ec",
       "agents/openai.yaml": "87bc466a91160c0a66e564d37f3e64e12d4e8dfa40f3fc9c77fdc1fed9893d10"
     },
     "lidfly-connection-doctor": {
@@ -78,7 +78,7 @@
       "agents/openai.yaml": "20f68cd794cdf3463575212a81df8145b22461c549e7243dd9e24e7b7500fc1e"
     },
     "max-posting": {
-      "SKILL.md": "19b7e45d7a479d7837351ced91980018192392e805c2ded567e21316c8213900",
+      "SKILL.md": "e87e5d8b76f1c02d2f23a375bc5cdbbcd9652d88a2bba81b1087a2ce18f62472",
       "agents/openai.yaml": "55afb7eaa838a6d5bf10443bbd773fa9922f1a410f93e85fa46f692f2e1a8124"
     },
     "mcp-v3-provider-context": {
@@ -111,7 +111,7 @@
       "agents/openai.yaml": "27daf69d4bf7a2b832828e0552fb731781d518a9ff5c5cd4a16a326da6d91f5e"
     },
     "telegram-posting": {
-      "SKILL.md": "70ff356db7a88c8692aac61f7242049a453fde2dcd4f10a4621c0e79f6dc32cc",
+      "SKILL.md": "22930d27d334d8b245f4dad16e0dfe68157c4db7441666467fb951d0264cb590",
       "agents/openai.yaml": "9b9b27e91eac886f5043a73887126c474599e2bc152f251de7fedf9588318d42"
     },
     "video-article-writer": {
@@ -129,7 +129,7 @@
       "references/methodology.md": "ceef2bf25641f19691cab7b4b68f80e360a906175af8fcf9b4d8102dca0a5edb"
     },
     "vk-social-community": {
-      "SKILL.md": "18de4072baefa7b51e40ce9669f22b96cdaa153c1d6b6a7253a31fc1f50afbd3",
+      "SKILL.md": "0442dd0e62d7152a5650a76b453d8eff558c83828c8c62dc5ca0d56331ce44c5",
       "agents/openai.yaml": "13b57a4668fb35086b24f4b4c19a131dee1edf7e2063198ebabb9d72ce1a1f4c"
     },
     "workspace-project-manager": {
