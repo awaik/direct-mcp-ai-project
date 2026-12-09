@@ -21,7 +21,7 @@ for (const skillPath of skillPaths) {
     /Write (?:through `call_write_tool`|\(`call_write_tool`\)):[\s\S]*workspace_add_tasks[\s\S]*workspace_schedule_ai_task/i,
   );
   assert.match(source, /new decision[^.]*workspace_add_tasks/i);
-  assert.match(source, /objects, actions, values[^.]*conditional branches[^.]*workspace_schedule_ai_task/i);
+  assert.match(source, /`workspace_schedule_ai_task`:[^\n]*objects, actions, values[^.]*conditional branches[^.]*(?:approved|workspace_schedule_ai_task)/i);
   assert.match(source, /(?:which type|created object type)[^.]*automatically[^.]*user/i);
   assert.match(source, /workspace_prepare_project_deletion[\s\S]*workspace_delete_project/i);
   assert.match(source, /explicit (?:textual )?confirmation/i);

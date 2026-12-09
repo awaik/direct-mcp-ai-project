@@ -55,7 +55,7 @@ Owner-only, irreversible, forbidden in AI autostarts.
 ## Reminders vs AI Autostarts
 
 - `workspace_add_tasks`: manual reminder (email only, no AI/provider execution). If a future check needs a new decision or confirmation, use `workspace_add_tasks`.
-- `workspace_schedule_ai_task`: AI autostart executing without new confirmation; objects, actions, values, and conditional branches must be fully approved before using `workspace_schedule_ai_task`.
+- `workspace_schedule_ai_task`: AI autostart executing without new confirmation; objects, actions, values, and conditional branches must be named in the plan and fully approved by the user. In the built-in chat the approval is the confirmation card of `workspace_schedule_ai_task`: prepare the card without asking for a separate text consent first (for a series of social posts values may be proposed as listed defaults; bids, budgets and other money values are named only by the user); in MCP clients get the approval before the call.
 - Set `allowed_tools` to real domain tools (not v3 meta-tools), pass `workspace_project_id`, and for writes include concrete targets and confirmed plan.
 
 ## Output
