@@ -34,8 +34,8 @@ Use for Yandex Direct campaign creation, audit, optimization, budgets, keywords,
 ## Разбор расхода («куда уходит бюджет»)
 
 1. Если пользователь назвал конкретный период или объект (кампанию/группу), работай прежде всего в этих границах.
-2. Иначе читай и сравнивай закрытые полные периоды — последние 7 или 30 полных дней против предыдущего сопоставимого окна; неполный текущий день показывай отдельно и не смешивай с закрытыми сутками.
-3. Разложи расход по кампаниям и их типам (`discover_all_campaigns`), а срез по типам сети — по `AdNetworkType` в `get_custom_report`.
+2. Иначе читай и сравнивай закрытые полные периоды — последние 7 или 30 полных дней против предыдущего сопоставимого окна; неполный текущий день показывай отдельно и не смешивай с закрытыми сутками (включение сегодняшнего дня в `get_custom_report` также заметно чаще уводит отчёт в офлайн-очередь).
+3. Разложи расход по кампаниям и их типам (`discover_all_campaigns`), а срез по типам сети — по `AdNetworkType` в `get_custom_report`. Объединяй совместимые срезы в 1–2 отчёта вместо 5 параллельных вызовов (у Reports API лимит 5 одновременных офлайн-отчётов на пользователя).
 4. По расходу на Поиске читай поисковые запросы (`analyze_search_queries` / `get_search_queries`); по расходу в сетях/РСЯ — площадки (`Placement` в `get_custom_report`). При доступном счётчике сопоставь цели и отчёт Метрики (`metrika_get_goals`, `metrika_get_report`).
 5. Явно оговаривай усечение выборки, неполные сутки и ограничения доступа; для проверок лимитов и показов опирайся на [показы, бюджет и конкуренты](references/serving-budget-competitors.md).
 
@@ -110,6 +110,7 @@ non_v5_campaign_suspected — гипотеза оболочки «Простой
 - For bidding, goals and learning status read [bidding strategy](references/bidding-strategy.md).
 - For customer bases, Look-alike, geo segments and retargeting by Yandex Audience segments read [audiences](references/audiences.md).
 - For missing impressions, a budget that must last a period and competitor comparisons read [serving, budget and competitors](references/serving-budget-competitors.md).
+- For Russian medical services moderation rules (disclaimers by ad format, license/documents, distinction from pharmaceuticals) read [medical moderation](references/medical-moderation.md).
 - `get_methodology(topic: "yandex")` uses the compact [compatibility methodology](references/methodology.md).
 
 ## Guardrails
@@ -121,6 +122,8 @@ non_v5_campaign_suspected — гипотеза оболочки «Простой
 - For agency/team Пространства include exact `workspace_project_id`.
 - Changes to goal, strategy, or budget over 30% require separate confirmation.
 - Never invent IDs, statistics, goals, counters, budgets, or Wordstat frequency.
+- Do not reuse a `sitelink_set_id` read via `get_ads(include_addon_details: false)` for another ad group without inspecting its URLs/UTMs via `sitelinks(action: "get")` or `include_addon_details: true`.
+- Newly created ads remain in `DRAFT` without impressions until moderated: explicitly tell the user and offer to send them to moderation from chat (`manage_ads(action: "moderate", ids: [...])`).
 
 ## Лендинги Директа
 
@@ -213,7 +216,7 @@ When asked to use an existing Metrika segment, follow [saved-segment reuse](refe
 
 Автоцели клика по телефону, email и мессенджеру — микроконверсии. Они не доказывают звонок или принятую заявку и не заменяют согласованную основную цель. Для responsive/графических объявлений ЕПК сначала прочитай фактический формат группы и проверь встроенный смарт-кроп; потребность в ручных ресайзах определяй по формату, не назначай их всем объявлениям заранее. При генерации креативов через `generate_ad_image` короткие русские надписи (кириллица, цифры) можно задавать прямо в промпте без лишних кавычек, когда надпись нужна формату или пользователю — не отправляй пользователя в сторонние редакторы за подписями, соблюдай правила модерации Директа по доле текста на картинке и не добавляй текст на чистые фотографии. После генерации креатива проверяй результат через `view_image` по `generated_image_id` до привязки к объявлению; при просьбе «в стиле сайта» сначала посмотри ключевые растровые картинки сайта через `view_image` (до 3 источников за вызов, при большем списке переходи к следующим позициям по `continuation`; если сайт закрыт или отдаёт только SVG — предложи клиенту прислать скриншот вложением).
 
-`DRAFT` не показывается даже при пополнении баланса. `manage_ads(action=moderate)` отправляет подходящие объявления DRAFT на проверку; `MODERATION` ещё не означает показы. После принятия модерацией показы могут начаться автоматически при наличии денег и выполнении остальных условий, если нет паузы или будущей даты старта. Перед модерацией предупреди об этом и согласуй готовность. Источник: https://yandex.ru/dev/direct/doc/ru/ads/moderate (Bridge8, 27.10.2026). Сохраняй бизнес-ограничения клиента, например показы только в праздники, при любом изменении стратегии.
+`DRAFT` не показывается даже при пополнении баланса. `manage_ads(action=moderate)` отправляет подходящие объявления DRAFT на проверку; `MODERATION` ещё не означает показы. После принятия модерацией показы могут начаться автоматически при наличии денег и выполнении остальных условий, если нет паузы или будущей даты старта. Перед модерацией предупреди об этом и согласуй готовность. Источник: https://yandex.ru/dev/direct/doc/ru/ads/moderate (Bridge8, 27.10.2026). Для медицинской рекламы (предупреждения по форматам, лицензия и документы, разграничение услуг и препаратов) опирайся на [модерацию медицинской рекламы](references/medical-moderation.md). Сохраняй бизнес-ограничения клиента, например показы только в праздники, при любом изменении стратегии.
 
 Во встроенном чате «создай цель и привяжи» можно оформить одним ChangeSet: `metrika_create_goal` → подходящий инструмент стратегии/кампании с binding `goal_id`. Не выдумывай будущий ID и не подменяй кампанию портфельной стратегией: `update_strategy` работает с ID портфельной стратегии. Просьба проверить через заданное время требует `workspace_schedule_ai_task`, точного проекта, времени и согласованного лимита будущего запуска; словесное обещание не создаёт расписания. Для Метрики сохрани `normalized_plan.required_tools[].scope.counter_id`, для отчётов Директа — точные кампании. Новые решения после будущего анализа остаются задачей владельцу, без заранее не согласованных записей.
 

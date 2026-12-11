@@ -103,8 +103,8 @@
       "references/geo-monitoring.md": "051b41635395f99607e68756ef3fa5229593836c7061355d7a1fa54645d4f8c9"
     },
     "serp-monitor": {
-      "SKILL.md": "10985756374d0817f8825c9846fc85a90179ab5208a65ea2596c2c4e1b7c2e1e",
-      "agents/openai.yaml": "9d55a40b9999bfa1405f5269fd42c4e1554533c8ad629e0e093b15ccf61e1ed1"
+      "SKILL.md": "04ffeadd497f1d11b3134fd308fc1d8aa96b5b898113858867eddaaa329a164d",
+      "agents/openai.yaml": "1097e5040f2e8ca70dc54af4acb7b858665c2ee5a15870bf5491a3ac06e6ca6f"
     },
     "social-post-copy": {
       "SKILL.md": "ecc0eabf87ae194622b5635416c86ae980ea539ba4402f56f54c192ea4cae089",
@@ -129,7 +129,7 @@
       "references/methodology.md": "ceef2bf25641f19691cab7b4b68f80e360a906175af8fcf9b4d8102dca0a5edb"
     },
     "vk-social-community": {
-      "SKILL.md": "2f84afb4773b1af57c274cf44f6a068a4f1a377b3ce672d40d8cac47a5e17b2c",
+      "SKILL.md": "c5cf30ef42da354303947a104d8be13f7030ab21681276c220db18da1fe8bbf9",
       "agents/openai.yaml": "13b57a4668fb35086b24f4b4c19a131dee1edf7e2063198ebabb9d72ce1a1f4c"
     },
     "workspace-project-manager": {
@@ -139,13 +139,14 @@
       "references/methodology.md": "8d4bf6e612658d4820080b9a8ededb7ec459d8d627307a41955330cec7f1974b"
     },
     "yandex-direct-campaign-builder": {
-      "SKILL.md": "07b2186583de0fe682804136a843f9a3ee4042c64016d7b5bbd277ac2a5e0bee",
+      "SKILL.md": "7157052cf0eae3992f41465b0adbdde5a946d9de1068bf440c06d4d864666f96",
       "agents/openai.yaml": "839127223c9ba2f88a465a94f99060a717cb7f9dd25697904883548023d29bde",
       "references/audiences.md": "72b21ee1409b9409a43a8f35addd3c59e845ad3b13a4f25ffc144bc622bf8484",
-      "references/bidding-strategy.md": "0247d6e24c754292b554672b8a881e79835492802a667e65df02ebb790a60f3d",
-      "references/campaign-creation-workflow.md": "f0fce39838c6eebcc09e17dde34e6ef918bd527446cdf4b949bddcc43d244d32",
+      "references/bidding-strategy.md": "46f7a3ceda86a23fb772184fac6f35ca6875758c59fbab1f808cf2ccaae9b766",
+      "references/campaign-creation-workflow.md": "0a13853b06467395178647b1d9e31a10e63d2384107ea77134f6fcc180e96d3a",
+      "references/medical-moderation.md": "561b2661a20c001c1750ccfb00aaec4a15adcf3b119684662ed7939a5b7d8f85",
       "references/methodology.md": "1034ff7a21a8859f25027f98f55b6bbfd7ed4cff6932e9acd6589e5b2d97f132",
-      "references/serving-budget-competitors.md": "e7a458b6b11e21ac0c67019a375839c25bd1e3bc8c68b6657a77c178942d6bde"
+      "references/serving-budget-competitors.md": "e2462e04ddb31afeae5c6250ab9ffba6d0652bb1849c51bc683015930ba182ce"
     },
     "yandex-eda": {
       "SKILL.md": "8ef47b2f83767620332fd247f5b86de29eb44f67e5c58d1d54e72dc573f7a1b5",
