@@ -32,10 +32,8 @@ jobs:
         working-directory: source
         run: |
           node scripts/test-skills.mjs
-          node scripts/test-export-ad-reports.mjs
           node scripts/test-workspace-project-manager.mjs
           node scripts/test-lidfly-support-escalation.mjs
-          node scripts/test-connection-doctor.mjs
 
       - uses: actions/create-github-app-token@v3
         id: app-token

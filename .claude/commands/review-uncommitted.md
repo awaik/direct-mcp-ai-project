@@ -76,8 +76,8 @@ docs/setup-*.md                   # инструкции по клиентам; 
 
 **Тесты — нет package.json/npm, всё через `node scripts/*.mjs` напрямую**
 - Затронут любой файл под `skills-source/`, `.agents/skills/`, `.claude/skills/`, `.codex/skills/`, `.openclaw/skills/`, `scripts/sync-skills.mjs`, `scripts/pull-lidfly-skills.mjs` или `.github/workflows/pull-lidfly-skills.yml` → прогони `node scripts/sync-skills.mjs --check` и `node scripts/test-skills.mjs`, приложи результат.
-- `test-skills.mjs` содержит десятки точечных regex-проверок конкретных формулировок в конкретных skills (site-commerce, page-migration, vk, editorial и т.д.) — при падении цитируй сообщение конкретного `assert`, а не пересказывай его своими словами.
-- Точечная функциональность → соответствующий тест, если он существует: `test-connection-doctor.mjs`, `test-export-ad-reports.mjs`, `test-lidfly-knowledge-maintainer.mjs`, `test-lidfly-support-escalation.mjs`, `test-workspace-project-manager.mjs`, `test-client-archives.mjs`.
+- Тесты не проверяют формулировки скиллов: текст скиллов пишется и проверяется в direct-mcp и приходит сюда подписанным релизом. Не добавляй regex-проверки текста `skills-source/`; при падении цитируй сообщение конкретного `assert`.
+- Точечная функциональность → соответствующий тест, если он существует: `test-lidfly-support-escalation.mjs`, `test-workspace-project-manager.mjs`, `test-client-archives.mjs`.
 - Правки внутри `scripts/*.mjs` сами по себе — обычный Node.js код: проверяй как код (границы try/catch, работа с fs/crypto, отсутствие лишних зависимостей вне stdlib), а не только как генератор markdown.
 
 **Бизнес-конфиги и legacy**

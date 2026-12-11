@@ -486,21 +486,6 @@ const sourceSnapshot = {
   files: sourceRecords,
 };
 
-const directSkill = readText(
-  path.join(sourceRoot, "yandex-direct-campaign-builder", "SKILL.md"),
-);
-if (/add_adgroup\/add_adgroups[\s\S]*UNIFIED_AD_GROUP/.test(directSkill)) {
-  throw new Error(
-    "yandex-direct-campaign-builder: add_adgroups must not be used for UNIFIED_AD_GROUP",
-  );
-}
-const serpSkill = readText(path.join(sourceRoot, "serp-monitor", "SKILL.md"));
-if (/Yandex XML tools|configured local scripts/i.test(serpSkill)) {
-  throw new Error(
-    "serp-monitor: obsolete unbundled local-script workflow remains",
-  );
-}
-
 // Preserve client-only edits: all existing generated copies of each source file must agree.
 for (const skillName of skills) {
   for (const relativePath of sourceFiles.get(skillName)) {

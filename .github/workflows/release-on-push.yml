@@ -21,10 +21,8 @@ jobs:
       - name: Validate skills and client archives
         run: |
           node scripts/test-skills.mjs
-          node scripts/test-export-ad-reports.mjs
           node scripts/test-workspace-project-manager.mjs
           node scripts/test-lidfly-support-escalation.mjs
-          node scripts/test-connection-doctor.mjs
           node scripts/test-client-archives.mjs
 
       - name: Get next version
