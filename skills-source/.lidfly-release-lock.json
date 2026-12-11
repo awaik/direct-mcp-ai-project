@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "key_id": "lidfly-skills-2026-01",
-  "release_version": "2026.12.11.1",
-  "registry_digest": "sha256:9c3f26bdc40abaae7d730950229ad5e18f048d5a9d49071e5f95c5fbe205ce9f",
-  "manifest_digest": "sha256:abd0ab0fb4f6f8cd143aa7c45787d7f305cc60c6d7850a6da8964c22f09b8242",
+  "release_version": "2026.12.11.2",
+  "registry_digest": "sha256:fbb21f98425ea10a50cd494147cc168271a2c29261a5a369b76e18f5eb4503ab",
+  "manifest_digest": "sha256:48a44cdd07c3bb72f49bbc4563b736d38c7a430e8de65f6a2cff9c0756d2a67b",
   "files": {
     "ai-markers-remove/agents/openai.yaml": "sha256:e7f4c0c7cb12533b2855f83a10fc8bfa7e0109e5504d50dc2670813585f79cff",
     "ai-markers-remove/SKILL.md": "sha256:266931aa924feebf8afa414d9e350daf792ad09b2f1010cb4b222a1802011c4c",
@@ -93,7 +93,7 @@
     "yandex-direct-campaign-builder/agents/openai.yaml": "sha256:839127223c9ba2f88a465a94f99060a717cb7f9dd25697904883548023d29bde",
     "yandex-direct-campaign-builder/references/audiences.md": "sha256:72b21ee1409b9409a43a8f35addd3c59e845ad3b13a4f25ffc144bc622bf8484",
     "yandex-direct-campaign-builder/references/bidding-strategy.md": "sha256:46f7a3ceda86a23fb772184fac6f35ca6875758c59fbab1f808cf2ccaae9b766",
-    "yandex-direct-campaign-builder/references/campaign-creation-workflow.md": "sha256:0a13853b06467395178647b1d9e31a10e63d2384107ea77134f6fcc180e96d3a",
+    "yandex-direct-campaign-builder/references/campaign-creation-workflow.md": "sha256:008003b7b7ab18d687198282183c04c9653f387b3b29301f447237c3e5678c32",
     "yandex-direct-campaign-builder/references/medical-moderation.md": "sha256:561b2661a20c001c1750ccfb00aaec4a15adcf3b119684662ed7939a5b7d8f85",
     "yandex-direct-campaign-builder/references/methodology.md": "sha256:1034ff7a21a8859f25027f98f55b6bbfd7ed4cff6932e9acd6589e5b2d97f132",
     "yandex-direct-campaign-builder/references/serving-budget-competitors.md": "sha256:e2462e04ddb31afeae5c6250ab9ffba6d0652bb1849c51bc683015930ba182ce",
