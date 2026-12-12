@@ -69,7 +69,7 @@
       "references/seo-feeds.md": "0932263c9d5b47ad9f4154c30e50f0bf36ff974be9e33c69e25c199e2d6f70b3",
       "references/shared-galleries.md": "6dedbfc4affaf920f7e85301373a013c74c3aab332c24e83fd890ae060aaeef3",
       "references/site-chrome.md": "6014ad12200b31b21cb3c65db2df4af0f5cbdc0f04a9eb299a8788dc3ffef7f2",
-      "references/static-sites.md": "3903018d1884591a41ca5f16ee303487eb09dbd1677d69a3c7ca5707f0122703",
+      "references/static-sites.md": "9851904f9c56ff09cd0594d02d2bfbb78ae37cc1f3f1966246d60e5c3f2fddbc",
       "references/visual-assets.md": "305d1f968e889d59162e9ddf1f9b25584d09cf078bd3e1d257ca19f997c124cd",
       "references/visual-qa.md": "e9e85f46678f9d82107ce435c497e439d9fbb4ef63881aa379a6c4c5f1048342"
     },
@@ -78,8 +78,8 @@
       "agents/openai.yaml": "20f68cd794cdf3463575212a81df8145b22461c549e7243dd9e24e7b7500fc1e"
     },
     "max-posting": {
-      "SKILL.md": "4cc51db888fb82451dd4156f7e4a9715f59d7a5088732870c7e6d936083d6f3e",
-      "agents/openai.yaml": "55afb7eaa838a6d5bf10443bbd773fa9922f1a410f93e85fa46f692f2e1a8124"
+      "SKILL.md": "38a4ab82b80590b8f4a79fb57922d6511df01aa4e04e78b4518be45ebb673e58",
+      "agents/openai.yaml": "af2adeeb0c469ee00751c9b6e330a12651b71cd068aeac192f8baf86456fe21f"
     },
     "mcp-v3-provider-context": {
       "SKILL.md": "5addea23e7bc48d89dcdd2739ad8deb21f646e0f9db6f320c9b1dbc2e71e572c",
@@ -129,7 +129,7 @@
       "references/methodology.md": "ceef2bf25641f19691cab7b4b68f80e360a906175af8fcf9b4d8102dca0a5edb"
     },
     "vk-social-community": {
-      "SKILL.md": "c5cf30ef42da354303947a104d8be13f7030ab21681276c220db18da1fe8bbf9",
+      "SKILL.md": "f8d93faa3f26eb20a6ac3b2696c4abf189e1bcc0b1d31b4a66a63e8f36020163",
       "agents/openai.yaml": "13b57a4668fb35086b24f4b4c19a131dee1edf7e2063198ebabb9d72ce1a1f4c"
     },
     "workspace-project-manager": {

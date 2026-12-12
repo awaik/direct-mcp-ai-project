@@ -1,7 +1,7 @@
 interface:
   display_name: "Постинг в MAX"
-  short_description: "Публикация постов в каналы MAX"
-  default_prompt: "Используй $max-posting, чтобы подготовить и опубликовать мой пост в подключённом канале MAX."
+  short_description: "Публикация постов в каналы и чаты MAX"
+  default_prompt: "Используй $max-posting, чтобы подготовить и опубликовать мой пост в подключённом канале или чате MAX."
 dependencies:
   tools:
     - type: "mcp"

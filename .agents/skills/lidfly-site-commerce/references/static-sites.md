@@ -1,12 +1,16 @@
 # Static Sites
 
-Only for static deployments, never managed pages. Read site/revision first.
-For a full build edit original sources, upload with `request_upload_archive`,
-preview/inspect, then `lidfly_deploy_static_site` with exact preview id, digest,
-revision and explicit replace confirmation. Route collisions block deployment;
-a locked full-root replacement requires browser unlock by the owner. Reread the
-site afterwards. Static forms may POST `/api/leads`; server code is unsupported.
-Never emulate platform behavior with page CSS.
+Static only. Read site/revision. Inventory branch paths before proposing a
+site or preview. For source ZIPs with .nojekyll, .env or server code, explain
+the risk before confirmation. Ask the builder for a separate public ZIP:
+root index.html, pages and assets at original paths. Check URLs, form
+handlers (/api/leads) and catalog products separately. Keep sources intact.
+
+Chat: public HTTPS ZIP or ZIP/folder in «Сайты». MCP: private PUT via
+`lidfly_request_upload_archive`. Retry preview on the same site. Inspect,
+then `lidfly_deploy_static_site` with exact preview id, digest, revision and
+explicit replace consent. Route collisions block deploy. Locked root needs
+owner browser unlock. Reread. No server code or CSS platform emulation.
 
 ## Replace existing files
 
