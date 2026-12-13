@@ -58,7 +58,7 @@
       "agents/openai.yaml": "fc2411979ebcb472d11acfd3de9a1c22b0ca2c3b5c06c73a080e99cd0df2e923"
     },
     "lidfly-site-commerce": {
-      "SKILL.md": "4c95c8af6fd55eab9662d4c532e38f42453330e19cba6007182830f7ff04d82a",
+      "SKILL.md": "96fc9fca8e37beb71a82d3201cefe590883858a7f349ef54634b308472ec49c6",
       "agents/openai.yaml": "956b538749795c2c0f2adedf4af1f0c9b62ba48d1b82ab80ea4299087d4c811a",
       "references/commerce.md": "a201e0f7fe8b6396ff7db760326860bdb9d65104f105e426773463b6dc6ae55a",
       "references/creative-page-direction.md": "a44f48ee8853bbf5fa9d90f383fcc30a4948aa3506f87ce5fdebd9eb70f5b49b",
@@ -78,7 +78,7 @@
       "agents/openai.yaml": "20f68cd794cdf3463575212a81df8145b22461c549e7243dd9e24e7b7500fc1e"
     },
     "max-posting": {
-      "SKILL.md": "38a4ab82b80590b8f4a79fb57922d6511df01aa4e04e78b4518be45ebb673e58",
+      "SKILL.md": "cc9e848e3c61cc1bf9ba1b7e2f0dd8078ab58400a830e7ad8ddeb2dc588b6aca",
       "agents/openai.yaml": "af2adeeb0c469ee00751c9b6e330a12651b71cd068aeac192f8baf86456fe21f"
     },
     "mcp-v3-provider-context": {
@@ -111,7 +111,7 @@
       "agents/openai.yaml": "27daf69d4bf7a2b832828e0552fb731781d518a9ff5c5cd4a16a326da6d91f5e"
     },
     "telegram-posting": {
-      "SKILL.md": "49b1d30105f432c0a8ca60e5f2a0ffaffc44ea7fdb1d376c06e596ae931bc314",
+      "SKILL.md": "ebccb1e6e1eb8d1a808a83291646656c4d85a1673bbf96a5c86fbb2e2f5d0d39",
       "agents/openai.yaml": "9b9b27e91eac886f5043a73887126c474599e2bc152f251de7fedf9588318d42"
     },
     "video-article-writer": {
@@ -129,8 +129,9 @@
       "references/methodology.md": "ceef2bf25641f19691cab7b4b68f80e360a906175af8fcf9b4d8102dca0a5edb"
     },
     "vk-social-community": {
-      "SKILL.md": "f8d93faa3f26eb20a6ac3b2696c4abf189e1bcc0b1d31b4a66a63e8f36020163",
-      "agents/openai.yaml": "13b57a4668fb35086b24f4b4c19a131dee1edf7e2063198ebabb9d72ce1a1f4c"
+      "SKILL.md": "51f6a6b690dec4f41b79e4bf24875b9e6e2efaaa1c07d578a52c6ada0f1dbb9d",
+      "agents/openai.yaml": "13b57a4668fb35086b24f4b4c19a131dee1edf7e2063198ebabb9d72ce1a1f4c",
+      "references/shopsy.md": "d75e791e8c2d9a34f9436243e73075a13d036ae4d2f1cd998c63d083a6c3f284"
     },
     "workspace-project-manager": {
       "SKILL.md": "9b79a278f9a4c5242c70138b14af6913aeacd104c21e6e415adaf7a1cdd05558",

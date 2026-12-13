@@ -16,6 +16,8 @@ an artifact. Never show, echo or save seller YooKassa secrets in visible documen
 
 ## Workflow
 
+Заказы из ИИ на своём домене: `lidfly_get_shop_mcp` → готовность → администратор `lidfly_update_shop_mcp` (direct/link/catalog) → перечитать. `lidfly_get_orders` с `source=ai_agent`. Алиса требует модерации Яндекса.
+
 ### Visual work
 
 Creation/redesign cycle within scope:
