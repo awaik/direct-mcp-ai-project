@@ -11,6 +11,16 @@ Use after the VK scope is resolved. Statistics results already state the execute
 
 Source: [Statistics API](https://ads.vk.com/doc/api/info/Statistics), checked 2026-09-27.
 
+## Offline web conversions via server-to-server (S2S)
+
+For a site pixel, configure a JS event with its conversion category. Copy the activation URL from **Сайты → События → Добавить событие → Условие наступления → JS-событие → Как подключить событие**. Use the pixel ID, goal name and value from that configuration.
+
+- Capture `rb_clickid` from the landing URL in the advertiser's system. Keep the latest click ID per customer for last-click attribution.
+- When the offline conversion occurs, the advertiser's server activates `https://top-fwz1.mail.ru/tracker?id=PIXELID;e=RG%3AGOAL_VALUE/GOAL_NAME;rb_clickid=RBCLICKID` using the saved ID. This records an event. Keep examples inert and use placeholders.
+- The alternative `userid` flow requires user synchronization in the site pixel and a matching `pid`. Mobile app postbacks follow the selected tracker's integration. Creating a goal alone does not transmit conversions.
+
+[VK Ads official offline event guide](https://ads.vk.com/help/general/sites/offline_events), checked via Bridge8 on 2026-12-14.
+
 ## Comparing Results
 
 - Compare CPA only for the same goal or event with the same `attribution` and `conversion_type`. A cheap intermediate event (page view, add to cart) does not replace a purchase or a qualified lead; changing the optimization goal is a separate decision agreed with the user.
