@@ -15,7 +15,7 @@
       "references/article-architecture.md": "f88bb23dafbc2b02b8caddb73a44c7470771120aa3912eeee312d8ba4961236a"
     },
     "avito-ads": {
-      "SKILL.md": "6c41c665a9f5ffba1761401f9444b6c9c6caf93d73c10c088e8a22ebe100373c",
+      "SKILL.md": "25d7d5b46d7c35704c3162bcfd6cfccd8a8f0baaf89ad48237e01d1e2397f73d",
       "agents/openai.yaml": "2e20daa9bd78e2d2c0fd26d32618c9964fbacd8175c21c77bf5e14866210864f",
       "references/audiences.md": "a649c9797d4db696213ca379e0291eb1905bbe73cb4d9afe28ea911ce71cc13a",
       "references/creatives-and-tracking.md": "2911646eb771d88c963493cfe3243443d7c835a1353d5e7c30a3b8148a9b9ea8",
@@ -140,7 +140,7 @@
       "references/methodology.md": "8d4bf6e612658d4820080b9a8ededb7ec459d8d627307a41955330cec7f1974b"
     },
     "yandex-direct-campaign-builder": {
-      "SKILL.md": "793968396e62004796e74c58c2734e890e2bb9935d894b8eca11261241382f5d",
+      "SKILL.md": "1415d285af7a00e9230a7182989e60591788d9609b4b6fcc4fda01469490c48c",
       "agents/openai.yaml": "839127223c9ba2f88a465a94f99060a717cb7f9dd25697904883548023d29bde",
       "references/audiences.md": "72b21ee1409b9409a43a8f35addd3c59e845ad3b13a4f25ffc144bc622bf8484",
       "references/bidding-strategy.md": "46f7a3ceda86a23fb772184fac6f35ca6875758c59fbab1f808cf2ccaae9b766",
