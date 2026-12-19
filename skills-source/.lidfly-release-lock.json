@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "key_id": "lidfly-skills-2026-01",
-  "release_version": "2026.12.18.1",
-  "registry_digest": "sha256:52eae034924e242dfcc1cedb2e2f54439a43a643611ebdef68ef15b42ea351dc",
-  "manifest_digest": "sha256:af2e3847af54f149b429c3b81975a55e822554b225dd5a978d59f240db0f0e50",
+  "release_version": "2026.12.19.1",
+  "registry_digest": "sha256:457f85a945c917a9f0768e81bafabf46bb82751590e2ff8fc1eba0c53d20ff20",
+  "manifest_digest": "sha256:14d581b5c71a841124d84564e5ef86dabd1650dfd20fdc1b29d57a195b21686d",
   "files": {
     "ai-markers-remove/agents/openai.yaml": "sha256:e7f4c0c7cb12533b2855f83a10fc8bfa7e0109e5504d50dc2670813585f79cff",
     "ai-markers-remove/SKILL.md": "sha256:266931aa924feebf8afa414d9e350daf792ad09b2f1010cb4b222a1802011c4c",
@@ -97,8 +97,9 @@
     "yandex-direct-campaign-builder/references/campaign-creation-workflow.md": "sha256:725ef01593b746c7c1c6827d7ee966091cf149152986a390ccd877f4bf5b2e15",
     "yandex-direct-campaign-builder/references/medical-moderation.md": "sha256:561b2661a20c001c1750ccfb00aaec4a15adcf3b119684662ed7939a5b7d8f85",
     "yandex-direct-campaign-builder/references/methodology.md": "sha256:1034ff7a21a8859f25027f98f55b6bbfd7ed4cff6932e9acd6589e5b2d97f132",
+    "yandex-direct-campaign-builder/references/negative-keywords.md": "sha256:cb9684745ad4d33e47d837b02ba8d801f599235ba7f3f65914bf90fa3548586b",
     "yandex-direct-campaign-builder/references/serving-budget-competitors.md": "sha256:e2462e04ddb31afeae5c6250ab9ffba6d0652bb1849c51bc683015930ba182ce",
-    "yandex-direct-campaign-builder/SKILL.md": "sha256:1415d285af7a00e9230a7182989e60591788d9609b4b6fcc4fda01469490c48c",
+    "yandex-direct-campaign-builder/SKILL.md": "sha256:67edb43a282ea8a4305f4d60a5138da1558d147ddc073b2691e8b6ba2914a87f",
     "yandex-eda/agents/openai.yaml": "sha256:84bf29873c56e1c38cdd2f8b59e068c33425708c55a60d46c91e330ada1f8f48",
     "yandex-eda/SKILL.md": "sha256:8ef47b2f83767620332fd247f5b86de29eb44f67e5c58d1d54e72dc573f7a1b5",
     "yandex-metrika/agents/openai.yaml": "sha256:7d59929e5869fb198bfe623b0693326e22ace5d20d9d4c85cefdd2052b52c855",
