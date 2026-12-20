@@ -10,3 +10,13 @@ Most writes have no readback endpoint: an answer with verification="manual" mean
 Tool schemas list the documented body and query fields; nested structures follow the Avito API docs. Required fields are rejected before the request leaves LidFly.
 Money, promotion, access, orders, statuses, blacklist, mailings and legal actions require explicit confirmation. Scheduled AI writes are disabled in the first release.
 PII, résumés, call recordings, delivery codes and private files require project admin access.
+
+## Примеры решений
+
+Для чтения через `get_skill_resource` укажи `name="avito-business"` и путь с префиксом `references/`.
+
+- [Движение денег, звонки и чаты, отзывы](contacts.md)
+- [Цены и остатки, заказы и возвраты](sales.md)
+- [Отклики и продление вакансии](hiring.md)
+- [Оценка объекта, цены и брони](realty.md)
+- [Ставка и продление продвижения](decisions.md)

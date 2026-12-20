@@ -5,7 +5,7 @@ description: "Создавать, аудитить и оптимизироват
 
 # VK Ads Campaign Builder
 
-Use for VK Ads campaigns, ad groups, banners, lead forms, statistics, audiences, contextual phrases, budgets, statuses, and creative checks.
+Сверка лидов, событий, исключений и переводов — `get_skill_resource({"name":"vk-ads-campaign-builder","path":"references/decisions.md"})`.
 
 ## v3 Scope First
 

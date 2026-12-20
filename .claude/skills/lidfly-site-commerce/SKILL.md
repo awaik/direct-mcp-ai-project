@@ -5,6 +5,8 @@ description: "Создавать, оформлять и проверять са�
 
 # LidFly Site Commerce
 
+При расхождении заявок проследи одну форму до счётчика, коллтрекинга и CRM. Если исход доставки неизвестен, сначала найди возможный дубль у получателя. Учебные примеры и порядок проверки — `get_skill_resource({"name":"lidfly-site-commerce","path":"references/decisions.md"})`.
+
 ## Contracts
 
 «Тема оформления» means visual tokens (colors/fonts/radius/renderer choices).
