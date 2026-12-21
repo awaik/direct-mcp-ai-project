@@ -34,7 +34,7 @@
       "references/sales.md": "adbc530217bbe77c9e6aab129d0878ae325e474409f842c57c8f4d6a3a427797"
     },
     "demand-research": {
-      "SKILL.md": "528adb090b18c5f24a09a985b771df24487df9de11c59af22f900ed3ff4f47e4",
+      "SKILL.md": "f6ffe57b9d5c53c918f27c624ccb5e28f162aa2c39a42f502f96fa01350cfdb3",
       "agents/openai.yaml": "4ae1e34f8b136042dcd3c07452dc35f1d2606960631248b61d6ce3ec9dca0738"
     },
     "export-ad-reports": {
@@ -98,7 +98,7 @@
       "agents/openai.yaml": "a87ad194b2f3ce344360fcf34cf3450b2d4ef758c606839bae086018d3d7a099"
     },
     "semantic-core": {
-      "SKILL.md": "8bb2320e3185670e16c9e621cfe3f7546cb2b3a1425d1c8d79ffcb1bea32c6c8",
+      "SKILL.md": "d73c8f4a7a88e6a0c1871a434577449563823a5754dc2e2b2bba7b7b72c241fd",
       "agents/openai.yaml": "116b7b6af9e73c0f2824a5c668df362166c734900a4a51da4069e0b5c229772a",
       "references/clustering-rules.md": "a585827955324684585f29845501cd2341cf384ecdfd6882c122edd55575ea64",
       "references/intent-and-minus-words.md": "3226be9efd3661cc6a96d0cfdf2b8fc87fb82f0b1e4852fcc0310372533ba63e",
@@ -111,7 +111,7 @@
       "references/geo-monitoring.md": "051b41635395f99607e68756ef3fa5229593836c7061355d7a1fa54645d4f8c9"
     },
     "serp-monitor": {
-      "SKILL.md": "04ffeadd497f1d11b3134fd308fc1d8aa96b5b898113858867eddaaa329a164d",
+      "SKILL.md": "ccdf5072faee40d2a498e7d0e04ec80c40434342d50d693f5612b46bad9d5897",
       "agents/openai.yaml": "1097e5040f2e8ca70dc54af4acb7b858665c2ee5a15870bf5491a3ac06e6ca6f"
     },
     "social-post-copy": {

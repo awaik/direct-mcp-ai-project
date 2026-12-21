@@ -59,3 +59,9 @@ If the campaign is not returned by the API (for example a statistics-only «Ба
 на поиске» or Campaign Wizard object), still provide ready-to-paste keywords and
 negative keywords. Explain the observed limitation and the manual addition path in
 the Yandex Direct web interface; never claim that phrases were added through the API.
+
+## After Wordstat
+
+Offer immediate `yandex_search_positions` (1–20 phrases, 1.50 RUB each) or `yandex_search_positions_night` (1–200 phrases, 0.50 RUB per unique phrase prepaid). Above 15 RUB total per request quote the sum and wait for consent. For 20 phrases the choice is 30 RUB now or 10 RUB overnight. Give the receipt date and email deadline (09:00 Moscow). For “покажи ночную проверку” use `yandex_search_positions_night_result` with `{}` for free, or supply the requested `check_id`. Report progress, automatic refunds for missed phrases and the observation time. Organic night results may differ from daytime results. Ask for the domain if needed. Use the same single region and device. Inspect competitor snippets with `yandex_search_web` and paid placements with `yandex_search_ads` separately. With Direct connected, offer a free `get_budget_forecast` for up to 100 phrases. Show the currency, region, monthly clicks and CPC range. The forecast covers all search demand from the previous month. Base campaign spending on the client's economics.
+
+Use `yandex_search_ai_answer` to identify cited sources, including the city in the question. Use `yandex_search_images` for a visual query and `yandex_search_by_image` to check reuse of a product photo. Read prices from schemas. On a direct request spend up to 15 RUB across all Yandex searches combined. Quote the total and wait for consent above that amount.
