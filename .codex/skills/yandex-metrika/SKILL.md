@@ -1,6 +1,6 @@
 ---
 name: yandex-metrika
-description: "Анализировать Яндекс Метрику и AppMetrica и безопасно управлять целями через LidFly MCP v3. Использовать для счётчиков, целей, UTM, CPA, конверсий, страниц, сравнений с точным counter_id и без client_login, а также установок и событий мобильных приложений."
+description: "Анализировать Яндекс Метрику и AppMetrica, управлять настройками счётчиков, фильтрацией роботов, доступами и целями через LidFly MCP v3. Использовать для счётчиков, целей, UTM, CPA, конверсий, страниц, сравнений с точным counter_id и без client_login, а также установок и событий мобильных приложений."
 ---
 
 # Yandex Metrika
@@ -21,6 +21,15 @@ Use for counters, goal reads and safe goal create/update/delete, traffic sources
 2. `get_tool_schema`.
 3. `call_tool` for `metrika_get_counters`, `metrika_get_counter`, `metrika_get_goals`, reports.
 4. Use explicit date ranges, attribution, dimensions, and goal ids. If the user does not choose attribution, pass `lastsign`; do not leave the model implicit.
+
+## Настройки счётчика
+
+1. Прочитай `metrika_get_counter` с `field="filters,operations,grants"`. Для отчёта без роботов за прошлый период используй `ym:s:isRobot=='No'`. Для изменения сбора новых визитов покажи текущий режим и последствия.
+2. После подтверждения передай в `call_write_tool` инструмент `metrika_update_counter` и, например, `{"counter_id":12345678,"changes":{"filter_robots":2}}`. Режим 1 применяет строгие правила, 2 добавляет поведение. Отсеянные визиты не сохраняются, восстановить их нельзя. Прошлые периоды остаются прежними. В `mirrors2` передавай полный итоговый список доменов.
+3. Сверь объект через `metrika_get_counter_settings`. В `metrika_manage_counter_filters` различай include (оставить только совпадения) и exclude (исключить их). Фильтры и `metrika_manage_counter_operations` меняют только новые данные, фильтрация необратима. Перед `metrika_manage_counter_grants` покажи логин и права, при publish явно предупреди об открытии статистики всем.
+4. Метки владельца читай через `metrika_get_labels`, меняй через `metrika_manage_labels`, назначай через `metrika_set_counter_label`. Перед `metrika_undelete_counter` проверь статус Deleted и право own. Для каждой записи получи подтверждение. При unknown проверь `get_write_operation_status` по operation_id, запись не повторяй.
+
+[Фильтры и операции](https://yandex.ru/support/metrica/ru/general/filters) · [Настройки](https://yandex.ru/dev/metrika/ru/management/openapi/counter/editCounter) · [Роботность](https://yandex.ru/dev/metrika/ru/stat/attributes/visits/behavior)
 
 ## Attribution Contract
 

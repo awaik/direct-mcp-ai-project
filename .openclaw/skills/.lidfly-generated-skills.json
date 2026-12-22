@@ -138,9 +138,9 @@
       "references/methodology.md": "7c8bb6378d2b66c13a5181b402ee6c2a0dd760ea213ec0b4319dc7523775483b"
     },
     "vk-social-community": {
-      "SKILL.md": "b3ee88d6acb198a927165858b10dac66db184021f3584b4f491e24d8f88028e8",
+      "SKILL.md": "fd282f1f1cda1686da447017264b78030e209d41337fd3a47fd6010996b30824",
       "agents/openai.yaml": "13b57a4668fb35086b24f4b4c19a131dee1edf7e2063198ebabb9d72ce1a1f4c",
-      "references/shopsy.md": "d75e791e8c2d9a34f9436243e73075a13d036ae4d2f1cd998c63d083a6c3f284"
+      "references/shopsy.md": "619e7ee70940f31016c6c44dbca4952840daa82b04644df52e9804b69f35273d"
     },
     "workspace-project-manager": {
       "SKILL.md": "9b79a278f9a4c5242c70138b14af6913aeacd104c21e6e415adaf7a1cdd05558",
@@ -165,7 +165,7 @@
       "agents/openai.yaml": "84bf29873c56e1c38cdd2f8b59e068c33425708c55a60d46c91e330ada1f8f48"
     },
     "yandex-metrika": {
-      "SKILL.md": "78a2c267b584691f5c43d8cc134fb6c52ed9509f341f80cc2df8b01ac18660ba",
+      "SKILL.md": "adc41cfcc5e4aab5c66f99b60bae2ea49e6cdf58e3836503967dc1159625d7fd",
       "agents/openai.yaml": "7d59929e5869fb198bfe623b0693326e22ace5d20d9d4c85cefdd2052b52c855",
       "references/appmetrica.md": "507c881280ad00d698468c9f5bca426509f3ef64f15200a23e49920be331e1e0"
     },
