@@ -16,6 +16,8 @@ add_unified_campaign
 
 The current `add_adgroup` schema has no `adgroup_type` argument. An explicit `unified_offer_retargeting` boolean, including `false`, creates the `UnifiedAdGroup` block; copy the source group's `UnifiedAdGroup.OfferRetargeting` value. Use the actual tool schema if an older description mentions `adgroup_type`. API reference: https://yandex.ru/dev/direct/doc/ru/adgroups/add (checked 2026-10-26).
 
+Товарное объявление: [порядок](decisions.md), раздел 5.
+
 ## Copy an existing campaign
 
 Read the source campaign, all groups, keywords and ads with pagination and the fields for their actual subtypes. Preserve the user's placement, geography, budget, strategy, goals, exclusions and tracking decisions; do not assume compact default reads contain the complete setup. Check reusable images, feeds, sitelinks and extensions before promising them in the copy. List API-inaccessible settings and any remaining gaps explicitly.

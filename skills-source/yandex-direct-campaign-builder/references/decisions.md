@@ -42,4 +42,18 @@
 
 У А осталось 1 500 ₽ на общем счёте при прежнем темпе всего аккаунта. Это примерно полдня запаса, точное время остановки неизвестно. Сначала проверьте ограничения оплаты и остаток А. У Б проверьте подтверждённые сделки и причину паузы. Для `agency_bulk_manage` выделите только однородные подтверждённые действия по точным парам логин–кампания. Проверьте каждый исход отдельно, не повторяйте успешную часть при частичном сбое.
 
-Сверено 20.12.2026 по [справке о минус-фразах](https://yandex.ru/support/direct/ru/keywords/negative-keywords), [составу набора](https://yandex.ru/dev/direct/doc/ru/negativekeywordsharedsets/get), [условиям сайта](https://yandex.ru/dev/direct/doc/ru/dynamictextadtargets/dynamictextadtargets), [клиентам агентства](https://yandex.ru/dev/direct/doc/ru/agencyclients/get), [данным аукциона](https://yandex.ru/dev/direct/doc/ru/keywordbids/get), [применимости ставок](https://yandex.ru/dev/direct/doc/ru/keywordbids/set) и [правилам общего счёта](https://yandex.ru/support/direct/ru/payments/shared-account). Расчёты и решения в примерах — методика LidFly.
+## 5. Товарное объявление в ЕПК
+
+Товарное объявление (`SHOPPING_AD`) создаётся в группе `UNIFIED_AD_GROUP`. Эту связку подтверждает документация Директа, поэтому не пишите клиенту, что совместимость неизвестна.
+
+1. Проверьте места показа [ЕПК](https://yandex.ru/support/direct/ru/unified-performance-campaign/about). Для теста на Поиске и в [Товарной галерее](https://yandex.ru/support/direct/ru/product-gallery/about) можно отключить РСЯ.
+2. Прочитайте объявления группы через `get_ads`. Существующее меняйте через `update_ad`, новое создавайте через `add_ad` с `SHOPPING_AD`. `LISTING_AD` устарел и работает в режиме совместимости.
+3. Прочитайте файл через `inspect_feed_content` с нужной категорией и ценой. В `note` видно, у скольких товаров заполнены `sales_notes` и параметры с единицами продажи и какие там значения.
+4. Проверьте обработку через `inspect_feed_usage`. Поле `filter_schema` появляется после `status: DONE`. У фида по ссылке `business_type: OTHER` — обычный ответ.
+5. Найдите эту схему в `get_dictionaries({"names":["FilterSchemas"]})` и берите из неё поля и операторы для `feed_filter_conditions`. Диапазон цен: `{"operand":"price","operator":"IN_RANGE","arguments":["100-500"]}`.
+6. `title_sources` и `text_sources` выбирайте из `title_and_text_sources`. Если цена зависит от единицы («за кг», «за м²»), а подпись лежит в `sales_notes`, предложите `text_sources: ["sales_notes"]`.
+7. В `default_texts` нужен один запасной текст до 81 символа. После подтверждения перечитайте объявление через `get_ads` и сверьте фид, фильтр и источники текста. Скриншоты предпросмотра у клиента не просите.
+
+Сверено 22.12.2026 по [типам объявлений](https://yandex.ru/dev/direct/doc/ru/objects/ad), [Ads.add](https://yandex.ru/dev/direct/doc/ru/ads/add), [Ads.update](https://yandex.ru/dev/direct/doc/ru/ads/update), [Feeds.get](https://yandex.ru/dev/direct/doc/ru/feeds/get), [Dictionaries.get](https://yandex.ru/dev/direct/doc/ru/dictionaries/get) и [справке о товарных объявлениях](https://yandex.ru/support/direct/ru/unified-performance-campaign/create-product).
+
+Разделы 1–4 сверены 20.12.2026 по [справке о минус-фразах](https://yandex.ru/support/direct/ru/keywords/negative-keywords), [составу набора](https://yandex.ru/dev/direct/doc/ru/negativekeywordsharedsets/get), [условиям сайта](https://yandex.ru/dev/direct/doc/ru/dynamictextadtargets/dynamictextadtargets), [клиентам агентства](https://yandex.ru/dev/direct/doc/ru/agencyclients/get), [данным аукциона](https://yandex.ru/dev/direct/doc/ru/keywordbids/get), [применимости ставок](https://yandex.ru/dev/direct/doc/ru/keywordbids/set) и [правилам общего счёта](https://yandex.ru/support/direct/ru/payments/shared-account). Расчёты и решения в примерах — методика LidFly.

@@ -34,7 +34,7 @@
       "references/sales.md": "adbc530217bbe77c9e6aab129d0878ae325e474409f842c57c8f4d6a3a427797"
     },
     "demand-research": {
-      "SKILL.md": "f6ffe57b9d5c53c918f27c624ccb5e28f162aa2c39a42f502f96fa01350cfdb3",
+      "SKILL.md": "7e2ff2b92424f7425d1d1ee158fed407cfe845a3f29079be800ed4d25b5e6995",
       "agents/openai.yaml": "4ae1e34f8b136042dcd3c07452dc35f1d2606960631248b61d6ce3ec9dca0738"
     },
     "export-ad-reports": {
@@ -98,7 +98,7 @@
       "agents/openai.yaml": "a87ad194b2f3ce344360fcf34cf3450b2d4ef758c606839bae086018d3d7a099"
     },
     "semantic-core": {
-      "SKILL.md": "d73c8f4a7a88e6a0c1871a434577449563823a5754dc2e2b2bba7b7b72c241fd",
+      "SKILL.md": "be3bf8443de3dfeb1edcb407d02fbfa6974618ead5092b1026d53f83da5fa7aa",
       "agents/openai.yaml": "116b7b6af9e73c0f2824a5c668df362166c734900a4a51da4069e0b5c229772a",
       "references/clustering-rules.md": "a585827955324684585f29845501cd2341cf384ecdfd6882c122edd55575ea64",
       "references/intent-and-minus-words.md": "3226be9efd3661cc6a96d0cfdf2b8fc87fb82f0b1e4852fcc0310372533ba63e",
@@ -111,7 +111,7 @@
       "references/geo-monitoring.md": "051b41635395f99607e68756ef3fa5229593836c7061355d7a1fa54645d4f8c9"
     },
     "serp-monitor": {
-      "SKILL.md": "ccdf5072faee40d2a498e7d0e04ec80c40434342d50d693f5612b46bad9d5897",
+      "SKILL.md": "fcfb8a8f0b289506250b0893283f3644d83c5524693a91f2417f692f0365a0d3",
       "agents/openai.yaml": "1097e5040f2e8ca70dc54af4acb7b858665c2ee5a15870bf5491a3ac06e6ca6f"
     },
     "social-post-copy": {
@@ -119,7 +119,7 @@
       "agents/openai.yaml": "27daf69d4bf7a2b832828e0552fb731781d518a9ff5c5cd4a16a326da6d91f5e"
     },
     "telegram-posting": {
-      "SKILL.md": "71a21c56bb5b450e2c4bc55c040f46dfb8678aa204d41e9fe91a2b94f9b45bce",
+      "SKILL.md": "58bc421367e66cf73d725be380c170fa25ed8c3ee8ee6cf588ddadf14c851f32",
       "agents/openai.yaml": "9b9b27e91eac886f5043a73887126c474599e2bc152f251de7fedf9588318d42"
     },
     "video-article-writer": {
@@ -138,7 +138,7 @@
       "references/methodology.md": "7c8bb6378d2b66c13a5181b402ee6c2a0dd760ea213ec0b4319dc7523775483b"
     },
     "vk-social-community": {
-      "SKILL.md": "fd282f1f1cda1686da447017264b78030e209d41337fd3a47fd6010996b30824",
+      "SKILL.md": "c80247c5e7b27cef1bc0b4c3a24fb790eb9e84a9704d16c3b64748aa21211ad7",
       "agents/openai.yaml": "13b57a4668fb35086b24f4b4c19a131dee1edf7e2063198ebabb9d72ce1a1f4c",
       "references/shopsy.md": "619e7ee70940f31016c6c44dbca4952840daa82b04644df52e9804b69f35273d"
     },
@@ -152,9 +152,9 @@
       "SKILL.md": "0dfbedc8e997714758a0365e1de5e719a5f844b19550fe387afbbccee608267d",
       "agents/openai.yaml": "839127223c9ba2f88a465a94f99060a717cb7f9dd25697904883548023d29bde",
       "references/audiences.md": "72b21ee1409b9409a43a8f35addd3c59e845ad3b13a4f25ffc144bc622bf8484",
-      "references/bidding-strategy.md": "46f7a3ceda86a23fb772184fac6f35ca6875758c59fbab1f808cf2ccaae9b766",
-      "references/campaign-creation-workflow.md": "725ef01593b746c7c1c6827d7ee966091cf149152986a390ccd877f4bf5b2e15",
-      "references/decisions.md": "dfe2b74cd733408d5468ea4f2ab74b27f8de54e4a821f8fc5182ef81f22dff82",
+      "references/bidding-strategy.md": "5d9168a322f85e241936dbaa9454fdb19e03900f1dd9fef65a4dc485f542613b",
+      "references/campaign-creation-workflow.md": "4162b2fc30dcdb96cad70e93d88fdea408ebc5ce31fd4442c9e1e3d6ca21f5fa",
+      "references/decisions.md": "c8a28a5bb4a770c2ec7e167fb65caaa2ec62ce2f0f9303ffc82f77037147275f",
       "references/medical-moderation.md": "561b2661a20c001c1750ccfb00aaec4a15adcf3b119684662ed7939a5b7d8f85",
       "references/methodology.md": "1034ff7a21a8859f25027f98f55b6bbfd7ed4cff6932e9acd6589e5b2d97f132",
       "references/negative-keywords.md": "cb9684745ad4d33e47d837b02ba8d801f599235ba7f3f65914bf90fa3548586b",

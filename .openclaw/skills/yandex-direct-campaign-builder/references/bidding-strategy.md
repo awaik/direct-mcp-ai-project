@@ -17,7 +17,9 @@
 
 ## Goals And Values Before A Conversion Strategy
 
-- Do not choose `priority_goals[].value` silently. Ask the user for the value of each goal or take it from the project memory, and name the values in the text before confirmation.
+- Use agreed values from the conversation or project memory. Otherwise propose `priority_goals[].value` now. Multiply profit or margin per paid order before ad spend by the fraction of goal completions that become paid orders. Compare the result with the current cost per completion on the same basis and state whether that goal pays for itself. If an input is missing, show two labeled scenarios and ask once. Use earlier answers. Show each amount for client approval before changing settings.
+- Example. At ₽2,000 margin and 1–2 paid orders per 10 forms, propose ₽200 at 10% or ₽400 at 20%. A ₽1,002 form costs more than either estimate, so forms alone do not cover ad spend.
+- When several sequential steps of one funnel are selected together, allocate one order’s margin across them. Multiply each nominal value by its assigned share (shares sum to 1). With equal thirds, nominal ₽50, ₽1,000 and ₽10,000 become ₽16.67, ₽333.33 and ₽3,333.33. Independent goals keep their own values. Source [Целевые действия](https://yandex.ru/support/direct/ru/strategies/priority-goals#conversion-value), Bridge8 snapshot 2026-11-10, checked 2026-12-22.
 - The strategy goals must match what was discussed. If a goal the conversation proposed (for example, calls) is not in the package, say so before confirmation.
 - Before a conversion strategy, compare the conversion volume of the chosen goals over a recent period with the learning condition: Yandex recommends a goal reached at least 10 times a week, and learning takes at least 1–2 weeks. With fewer conversions, consider a more frequent meaningful goal, pay per click, or several valued steps of the funnel (below). Source: https://yandex.ru/support/direct/ru/troubleshooting/conversions, checked 2026-10-04 (the same fact is the `direct.strategy_learning_volume` platform note of `get_strategy_learning_status`).
 
