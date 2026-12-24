@@ -5,6 +5,8 @@ description: "Управлять Пространствами LidFly и project-
 
 # Workspace Project Manager
 
+Вне чата LidFly: если инструментов LidFly нет, не заменяй их браузером, действуй по `$lidfly-connection-doctor`.
+
 Use for projects, memory, decisions, documents, settings, campaign context, tasks, reminders and scheduled AI checks.
 
 ## Model

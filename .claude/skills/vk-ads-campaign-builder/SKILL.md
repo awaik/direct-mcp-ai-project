@@ -5,6 +5,8 @@ description: "Создавать, аудитить и оптимизироват
 
 # VK Ads Campaign Builder
 
+Вне чата LidFly: если инструментов LidFly нет, не заменяй их браузером, действуй по `$lidfly-connection-doctor`.
+
 Сверка лидов, событий, исключений и переводов — `get_skill_resource({"name":"vk-ads-campaign-builder","path":"references/decisions.md"})`.
 
 ## v3 Scope First

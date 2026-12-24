@@ -5,6 +5,8 @@ description: "Исследовать поисковый спрос через Li
 
 # Demand Research
 
+Вне чата LidFly: если инструментов LidFly нет, не заменяй их браузером, действуй по `$lidfly-connection-doctor`.
+
 Use for demand checks, seasonality, missed demand, keyword cannibalization, region demand, and intent verification.
 
 ## Wordstat Rules

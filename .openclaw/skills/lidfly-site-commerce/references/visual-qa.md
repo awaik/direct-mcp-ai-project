@@ -29,9 +29,11 @@ For `commerce_taxonomy`: `lidfly_get_catalog_node_page` →
 `next_safe_call`, refresh scope/revision and resolve the cause before retrying.
 Never repeat an identical structurally invalid request.
 
-For static sites inspect the actual preview/published page in a browser; managed
-inspection need not accept static routes. State unavailable image/interaction
-checks explicitly. Source: LidFly tool contracts, verified 02.11.2026.
+For a published static or HTML page use `lidfly_inspect_site_visual` with the
+actual route. After HTML creation, replacement or conversion in chat, check
+the automatic desktop and mobile report. A missing /favicon.ico (404) alone
+is informational. State unavailable image or interaction checks explicitly.
+Source: LidFly tool contracts, verified 24.12.2026.
 
 ## Creation/redesign checklist
 

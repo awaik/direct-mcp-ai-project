@@ -5,6 +5,8 @@ description: "Поддерживать самообновляемую базу �
 
 # LidFly Knowledge Maintainer
 
+Вне чата LidFly: если инструментов LidFly нет, не заменяй их браузером, действуй по `$lidfly-connection-doctor`.
+
 Поддерживай накопленную базу знаний силами текущего клиентского ИИ. LidFly хранит данные, проверяет декларативный changeset и атомарно публикует generation, но не вызывает LLM, не скачивает URL и не извлекает смысл из файлов.
 
 Перед первым вызовом прочитай [wire contract](references/contracts.md).

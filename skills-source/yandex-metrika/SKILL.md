@@ -5,6 +5,8 @@ description: "Анализировать Яндекс Метрику и AppMetri
 
 # Yandex Metrika
 
+Вне чата LidFly: если инструментов LidFly нет, не заменяй их браузером, действуй по `$lidfly-connection-doctor`.
+
 Use for counters, goal reads and safe goal create/update/delete, traffic sources, UTM, Direct reports, CPA, conversion health, popular pages, ecommerce, and period comparisons.
 
 ## Scope

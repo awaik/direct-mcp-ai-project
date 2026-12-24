@@ -5,6 +5,8 @@ description: "Выгружать отчёты Яндекс Директа, Ме�
 
 # Export Ad Reports
 
+Вне чата LidFly: если инструментов LidFly нет, не заменяй их браузером, действуй по `$lidfly-connection-doctor`.
+
 Use this skill as the handoff between a provider skill, LidFly MCP v3 read calls, and Google connector write actions. Do not write the export to a Workspace unless the user separately asks for that.
 
 ## Data Boundary

@@ -5,6 +5,8 @@ description: "Создавать, оформлять и проверять са�
 
 # LidFly Site Commerce
 
+Вне чата LidFly: если инструментов LidFly нет, не заменяй их браузером, действуй по `$lidfly-connection-doctor`.
+
 При расхождении заявок проследи одну форму до счётчика, коллтрекинга и CRM. Если исход доставки неизвестен, сначала найди возможный дубль у получателя. Учебные примеры и порядок проверки — `get_skill_resource({"name":"lidfly-site-commerce","path":"references/decisions.md"})`.
 
 ## Contracts

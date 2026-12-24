@@ -5,6 +5,8 @@ description: "Собирать семантическое ядро для SEO и
 
 # Semantic Core
 
+Вне чата LidFly: если инструментов LidFly нет, не заменяй их браузером, действуй по `$lidfly-connection-doctor`.
+
 Use when the user asks to build a keyword core, cluster semantics, prepare SEO structure, or prepare ad campaign groups from demand.
 
 ## Inputs

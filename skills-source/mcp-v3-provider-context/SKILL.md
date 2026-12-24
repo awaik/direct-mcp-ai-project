@@ -5,6 +5,8 @@ description: "Разрешать provider scope в LidFly MCP v3 через get_
 
 # MCP v3 Provider Context
 
+Вне чата LidFly: если инструментов LidFly нет, не заменяй их браузером, действуй по `$lidfly-connection-doctor`.
+
 Use this helper before any provider task where the account, client, connection, campaign, or Workspace project is not already exact.
 
 ## Required Sequence

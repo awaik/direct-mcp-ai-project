@@ -5,6 +5,8 @@ description: "Работать с Яндекс Вебмастером через
 
 # Yandex Webmaster
 
+Вне чата LidFly: если инструментов LidFly нет, не заменяй их браузером, действуй по `$lidfly-connection-doctor`.
+
 Use for Яндекс Вебмастер site checks: hosts, diagnostics, indexing, pages in search, search queries, links, sitemap, recrawl, verification, feeds, and Pro export.
 
 ## Access Model

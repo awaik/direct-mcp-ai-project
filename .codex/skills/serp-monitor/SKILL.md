@@ -5,6 +5,8 @@ description: "Проверять позиции сайта и органичес
 
 # SERP Monitor
 
+Вне чата LidFly: если инструментов LidFly нет, не заменяй их браузером, действуй по `$lidfly-connection-doctor`.
+
 Use for checking a site's current positions in Yandex organic search, competitors ranked above it, snippets, and the movement of queries, CTR, and average positions over time.
 
 ## Sources
