@@ -38,11 +38,15 @@ For «реклама в MAX», «канал MAX» or MAX messenger ads, read [MA
 
 ## Analytics
 
-Before evaluating statistics, CPA, reach, budget distribution, missing impressions or a reach forecast, read [VK Ads analytics](references/analytics.md). Tool descriptions carry no evaluation thresholds; judgment comes from that reference and the client's goals in project memory.
+До оценки статистики, CPA, охвата, бюджета и причин нулевых показов сверь [методику](references/analytics.md) и цели проекта.
+
+## Выбор аудитории
+
+Для групп по теме или групп конкурентов начни с рекламы на их подписчиков. Ссылки или доступный `vk_social_search_communities` → `vk_add_vk_group` для новых источников → `vk_create_segment` (`remarketing_vk_group`, `source_id` из `object_id`) → `targetings.segments`. Сравни с ключевыми фразами и интересами. Широкая аудитория может распылить малый бюджет, узкая — дать мало показов.
 
 ## Phrase Expansion
 
-Offer `search_phrase_vectorization` only when the user wants broader reach from contextual phrases; do not enable it as a default optimization. Explain the audience change before confirmation, use a phrase segment in `targetings.segments`, and reread the field after creation. Manual user-filter does not support this setting. An unconfirmed write must not be repeated. Source: [VK AdGroup API](https://ads.vk.ru/doc/api/object/AdGroup), local documentation checked 2026-09-26; live reads on the own account accepted `fields` but omitted this field, so absence is not proof of `false`.
+Offer `search_phrase_vectorization` only for requested expansion. Explain before consent. Use a phrase segment in `targetings.segments`, reread after creation. Unsupported in manual user-filter. Never retry unconfirmed writes. [VK AdGroup](https://ads.vk.ru/doc/api/object/AdGroup), 2026-09-26. Own GET accepted `fields` but omitted it. Missing ≠ false.
 
 ## Creative And Text
 
