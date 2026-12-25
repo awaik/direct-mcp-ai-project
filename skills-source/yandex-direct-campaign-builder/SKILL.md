@@ -122,7 +122,7 @@ non_v5_campaign_suspected — гипотеза оболочки «Простой
 - Read current state before write.
 - Show the write plan and use the current surface confirmation contract. Built-in chat accepts the next user text or the server-issued action for the same sealed ChangeSet; external MCP requires its explicit textual consent. Never invent a confirmation button.
 - For agency/team Пространства include exact `workspace_project_id`.
-- Changes to goal, strategy, or budget over 30% require separate confirmation.
+- Changes to goal or strategy require separate confirmation. For a budget change over 30%, show the old and proposed amounts side by side.
 - Never invent IDs, statistics, goals, counters, budgets, or Wordstat frequency.
 - Do not reuse a `sitelink_set_id` read via `get_ads(include_addon_details: false)` for another ad group without inspecting its URLs/UTMs via `sitelinks(action: "get")` or `include_addon_details: true`.
 - Newly created ads remain in `DRAFT` without impressions until moderated: explicitly tell the user and offer to send them to moderation from chat (`manage_ads(action: "moderate", ids: [...])`).
@@ -210,7 +210,7 @@ The export handoff applies only when this host exposes the skill and a Google wr
 
 [Практикум по аудиту минусов](references/negative-keywords.md)
 
-По [справке Директа](https://yandex.ru/support/direct/ru/keywords/negative-keywords), проверенной 20.12.2026, на поиске минус-фраза без операторов исключает запросы со всеми её словами. При полном вхождении в ключ до 18.01.2027 она не срабатывает для этого ключа, с 18.01.2027 — для всей его группы, включая автотаргетинг. Остальные группы проверяй отдельно. `[]` закрепляет порядок, `!` — словоформу, `+` — обязательность слова, кавычки — запрос только из указанных слов. Кавычки действуют и при полном совпадении с ключом. Для одного бренда используй `"битрикс"`, если нужно исключить только запрос из него: `[битрикс]` такого ограничения не задаёт. `![битрикс]` не исправляй догадкой — уточни намерение. Сочетание `серый +в !яблоках` допустимо. Для автотаргетинга не обещай исключение полного пересечения: проверь реальные Query/MatchedKeyword/CriterionType. Предпросмотр без морфологии — только нижняя оценка по прочитанным строкам.
+По [справке Директа](https://yandex.ru/support/direct/ru/keywords/negative-keywords), проверенной 25.12.2026, на поиске минус-фраза без операторов исключает запросы со всеми её словами. При полном вхождении в ключ до 01.02.2027 она не срабатывает для этого ключа, с 01.02.2027 — для всей его группы, включая автотаргетинг. Остальные группы проверяй отдельно. `[]` закрепляет порядок, `!` — словоформу, `+` — обязательность слова, кавычки — запрос только из указанных слов. Кавычки действуют и при полном совпадении с ключом. Для одного бренда используй `"битрикс"`, если нужно исключить только запрос из него: `[битрикс]` такого ограничения не задаёт. `![битрикс]` не исправляй догадкой — уточни намерение. Сочетание `серый +в !яблоках` допустимо. Для автотаргетинга не обещай исключение полного пересечения: проверь реальные Query/MatchedKeyword/CriterionType. Предпросмотр без морфологии — только нижняя оценка по прочитанным строкам.
 
 ## Existing Metrika audiences
 

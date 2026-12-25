@@ -106,7 +106,7 @@ description: "Вести сообщества ВКонтакте через LidF
 
 До прикрепления `saved_photo_ids` место и владелец фото не гарантированы. Сверь этап в `failure_details.diagnostic.method`. Сбой сверки в `verification_diagnostic` не доказывает, что отправки не было.
 
-Предложенные читай через `vk_social_get_posts(filter:"suggests")`. В `vk_social_review_suggested_post` явно выбери публикацию (`publish`) или отклонение (`reject`). Выпуск проверь на стене. Публичные посты ищи через `vk_social_search_posts`, сообщества — `vk_social_search_communities`. Ссылку или имя сначала переведи в `group_id` через `vk_social_resolve_community`. Публичное чтение доступно без прав управления.
+Предложенные читай через `vk_social_get_posts(filter:"suggests")`. В `vk_social_review_suggested_post` явно выбери публикацию (`publish`) или отклонение (`reject`). При publish передай правку в message, для отложенного выпуска добавь publish_at с поясом, проверь текст и фото по возвращённому ID на стене или в postponed. Публичные посты ищи через `vk_social_search_posts`, сообщества — `vk_social_search_communities`. Ссылку или имя сначала переведи в `group_id` через `vk_social_resolve_community`. Публичное чтение доступно без прав управления.
 
 ## Истории
 

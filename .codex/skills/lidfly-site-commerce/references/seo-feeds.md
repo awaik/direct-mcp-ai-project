@@ -31,7 +31,7 @@ Use only public, factual contacts, address/geo, opening hours, `sameAs`, service
 
 ### Articles And RSS
 
-Publish or update an article through `lidfly_publish_blog_article`; LidFly generates Article JSON-LD, Open Graph, Twitter Cards, and the marker-owned `/rss.xml`. There is no separate RSS write tool. A user-owned `/rss.xml` is preserved and reported as a warning rather than overwritten.
+Publish or update an article through `lidfly_publish_blog_article`; LidFly generates Article JSON-LD, Open Graph, Twitter Cards, and the marker-owned `/rss.xml`. Use a separate `pinterest_rss_xml` profile for Pinterest products, e.g. `/pinterest-rss.xml`. A user-owned `/rss.xml` is preserved and reported as a warning rather than overwritten.
 
 
 ### Specialist Profiles And Article Author Type
