@@ -56,7 +56,7 @@ claude mcp add \
 
 ```text
 Name: LidFly
-URL: https://lidfly.ru/mcp/v3
+URL: https://tech48.lidfly.ru/mcp/v3
 ```
 
 4. Нажмите **`Connect`** и подтвердите вход по email в браузере (OAuth).

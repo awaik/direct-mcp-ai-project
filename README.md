@@ -64,7 +64,7 @@
 |---|---|---|
 | **OpenAI Codex** (приложение, CLI, VS Code) | `.codex/config.toml`, `AGENTS.md`, `.agents/skills/` + готовый архив [`lidfly-codex.zip`](https://github.com/awaik/direct-mcp-ai-project/releases/latest/download/lidfly-codex.zip) | [docs/setup-codex.md](docs/setup-codex.md) · [lidfly.ru/codex](https://lidfly.ru/codex/) |
 | **Claude Code** (терминал и VS Code) | `.mcp.json`, `CLAUDE.md`, `.claude/skills/` + готовый архив [`lidfly-claude-code.zip`](https://github.com/awaik/direct-mcp-ai-project/releases/latest/download/lidfly-claude-code.zip) | [docs/setup-claude-code.md](docs/setup-claude-code.md) · [lidfly.ru/claude](https://lidfly.ru/claude/) |
-| **Claude Desktop** (macOS / Windows) | Подключение через Custom Connector `https://lidfly.ru/mcp/v3` и рабочую папку Cowork | [docs/setup-claude-code.md](docs/setup-claude-code.md#claude-desktop) · [lidfly.ru/claude](https://lidfly.ru/claude/) |
+| **Claude Desktop** (macOS / Windows) | Подключение через Custom Connector `https://tech48.lidfly.ru/mcp/v3` и рабочую папку Cowork | [docs/setup-claude-code.md](docs/setup-claude-code.md#claude-desktop) · [lidfly.ru/claude](https://lidfly.ru/claude/) |
 | **ChatGPT** (Plus, Pro, Business, Enterprise, Edu) | Прямое подключение MCP-приложения по OAuth в браузере | [docs/setup-chatgpt.md](docs/setup-chatgpt.md) |
 | **Cursor** | `.cursor/mcp.json`, `AGENTS.md`, `.agents/skills/` + готовый архив [`lidfly-cursor.zip`](https://github.com/awaik/direct-mcp-ai-project/releases/latest/download/lidfly-cursor.zip) | [docs/setup-cursor.md](docs/setup-cursor.md) |
 | **VS Code / GitHub Copilot / Continue** | `.vscode/mcp.json`, `AGENTS.md`, `.agents/skills/` | [docs/setup-vscode-copilot.md](docs/setup-vscode-copilot.md) |
