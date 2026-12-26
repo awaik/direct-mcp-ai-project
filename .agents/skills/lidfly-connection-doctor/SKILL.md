@@ -33,7 +33,7 @@ description: "Диагностировать подключение LidFly MCP v
 
 ## Диагностируй по порядку
 
-1. Проверь, настроен ли удалённый Streamable HTTP endpoint `https://lidfly.ru/mcp/v3` в формате текущего клиента.
+1. Проверь, настроен ли удалённый Streamable HTTP endpoint `https://lidfly.ru/mcp/v3` в формате текущего клиента. У коннектора Claude (Claude Desktop, claude.ai, телефон) адрес свой: `https://tech48.lidfly.ru/mcp/v3`.
 2. Определи выбранный способ авторизации: OAuth по email или API-ключ аккаунта в заголовке `Authorization: Bearer <account_key>`. Проверь состояние именно этого способа.
 3. Только после успешной авторизации MCP проверь доступность верхнеуровневых LidFly tools.
 4. Только после успешного MCP соединения проверяй provider-подключения через `get_provider_context`. Если пользователь ждёт кабинеты, которые у него подключены в LidFly, сначала проверь аккаунт и способ входа (раздел «MCP работает, но кабинетов нет»).
@@ -106,7 +106,7 @@ ChatGPT хранит снимок списка инструментов и сх�
 - Codex: `.codex/config.toml` и `codex mcp login lidfly`.
 - Cursor: `.cursor/mcp.json` с HTTP endpoint.
 - OpenCode: `opencode.json`/`opencode.jsonc`, `"type": "remote"`, URL `https://lidfly.ru/mcp/v3` и `opencode mcp auth lidfly`.
-- Claude Desktop: native Connector/Integration, без `.cursor/mcp.json`.
+- Claude Desktop: native Connector/Integration с адресом `https://tech48.lidfly.ru/mcp/v3`, без `.cursor/mcp.json`.
 - VS Code: config Claude Code или Codex, который реально работает внутри VS Code.
 
 Транспорт должен быть HTTP/Streamable HTTP, не SSE.
@@ -119,6 +119,12 @@ ChatGPT хранит снимок списка инструментов и сх�
 - `oauth_access_token`: до сервера дошёл OAuth-токен, но он истёк, отозван или больше не принимается. Это слой `mcp_oauth`: обнови токен или повтори вход. Не удаляй статический заголовок без отдельного доказательства.
 
 Не смешивай эти ветки: одинаковый HTTP `401` не означает одинаковую причину.
+
+### Коннектор Claude: «Конфигурация входа не найдена», код `ofid_…`
+
+Коннектор в Claude Desktop, claude.ai и на телефоне обращается к LidFly из облака Claude, а не с компьютера человека. На адресе `https://lidfly.ru/mcp/v3` часть таких соединений не устанавливается: Claude просит переподключиться, пишет «Конфигурация входа не найдена» или `doesn't seem to be a connector that Claude supports` и показывает код `ofid_…`. Это слой `transport`: VPN, почта и ключ ни при чём.
+
+Одно действие восстановления: удалить коннектор LidFly в Settings → Connectors, добавить новый с адресом `https://tech48.lidfly.ru/mcp/v3` и войти с той же почтой. Адрес готового коннектора не редактируется; данные аккаунта LidFly сохраняются. Claude Code, Codex, ChatGPT и остальные клиенты остаются на `https://lidfly.ru/mcp/v3`.
 
 ### OpenCode: статический Authorization перекрывает OAuth
 

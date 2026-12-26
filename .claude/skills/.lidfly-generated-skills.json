@@ -47,12 +47,12 @@
       "references/russian-patterns.md": "62db0207de0987f0bd6a60127247590fe81451afbd5a6768c8ae0a2c65e34401"
     },
     "lidfly-agents": {
-      "SKILL.md": "6f470d29cca41f0bbb03e3c5cee17b408611d29ff0500c6be5f4941fb056f560",
+      "SKILL.md": "e11a1c8c1a0140618e3b77b203c05070d69339148dbad2974bd2772d421c5e5c",
       "agents/openai.yaml": "87bc466a91160c0a66e564d37f3e64e12d4e8dfa40f3fc9c77fdc1fed9893d10",
       "references/decisions.md": "ce945ab243fc88394dbc7070784473b58fdb1b919d2e69776b15039b539a1356"
     },
     "lidfly-connection-doctor": {
-      "SKILL.md": "57209e1e60d3a9a4b5b8b69d307e16e8821f52f674c223528ce8d7800e576f28",
+      "SKILL.md": "570478d54965834e65deec419cd77df0590a0eefdd3bd22b5bd08a164a66fa00",
       "agents/openai.yaml": "0c122a44d7f8094be46f36aa15503db5698be801c1e1e2697c8aa1079ebb11ca"
     },
     "lidfly-knowledge-maintainer": {
