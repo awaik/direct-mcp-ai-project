@@ -142,7 +142,7 @@ description: "Вести сообщества ВКонтакте через LidF
 
 Свойства → варианты → назначь `variant_ids` → `vk_social_group_products`. Пустой поиск проверь без `query`. Заказы: `vk_social_list_orders`, `vk_social_get_order`, `vk_social_update_order`. Полные контакты — владельцу по запросу для одного заказа.
 
-`vk_social_create_product` создаёт товар, `vk_social_create_post` — пост. На «выложи услугу» до записи уточни формат. Для витрины «Услуги» готовь текст, цену, фото и ручные шаги (`market.add` VK API 5.199, 03.12.2026). Существующие услуги — `vk_social_list_products` с `catalog:"services"`, по `item_id` — `vk_social_get_product`, `vk_social_edit_product`, `vk_social_set_product_state`.
+Уточни формат услуги. Пост — `vk_social_create_post`, карточка — `vk_social_create_product`. По наблюдениям 12.2026 ветка «Другое» (`path[0].id=12`) даёт услугу, прочие — товар. Включи «Товары», для услуги ещё «Управление → Разделы → Услуги». Готовые услуги: `vk_social_list_products` (`catalog:"services"`), `vk_social_get_product`, `vk_social_edit_product`, `vk_social_set_product_state`.
 
 ## Оформление сообщества и автозадачи
 
