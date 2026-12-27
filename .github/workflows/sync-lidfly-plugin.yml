@@ -40,12 +40,12 @@ jobs:
         with:
           client-id: ${{ vars.LIDFLY_PLUGIN_SYNC_CLIENT_ID }}
           private-key: ${{ secrets.LIDFLY_PLUGIN_SYNC_PRIVATE_KEY }}
-          owner: awaik
+          owner: Lidfly-LLC
           repositories: lidfly-plugins
 
       - uses: actions/checkout@v7
         with:
-          repository: awaik/lidfly-plugins
+          repository: Lidfly-LLC/lidfly-plugins
           token: ${{ steps.app-token.outputs.token }}
           path: plugin
           fetch-depth: 0
@@ -101,7 +101,7 @@ jobs:
         run: |
           existing="$(
             gh pr list \
-              --repo awaik/lidfly-plugins \
+              --repo Lidfly-LLC/lidfly-plugins \
               --head automation/sync-skills \
               --base main \
               --state open \
@@ -110,12 +110,12 @@ jobs:
           )"
           if test -n "$existing"; then
             gh pr edit "$existing" \
-              --repo awaik/lidfly-plugins \
+              --repo Lidfly-LLC/lidfly-plugins \
               --title "chore: sync LidFly skills" \
               --body "Rolling sync from awaik/direct-mcp-ai-project@${GITHUB_SHA}."
           else
             gh pr create \
-              --repo awaik/lidfly-plugins \
+              --repo Lidfly-LLC/lidfly-plugins \
               --head automation/sync-skills \
               --base main \
               --title "chore: sync LidFly skills" \
