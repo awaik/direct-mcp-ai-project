@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "key_id": "lidfly-skills-2026-01",
-  "release_version": "2026.12.27.1",
-  "registry_digest": "sha256:f24f6543fabc680a14fd54a95fb78d608be46d1c4884e48c225e32d009082b16",
-  "manifest_digest": "sha256:ea648b3892eb308cc4f6cd564800300eb4fab56c17f1b67a6d61cb31e9518ac4",
+  "release_version": "2026.12.28.1",
+  "registry_digest": "sha256:847eb340348222fd20b5d46bd12da9ec33d417b7f0a8a7bdb1c60bdff5156f2c",
+  "manifest_digest": "sha256:a03b426768cfb8962774b056c602734a49c3c4405d8833f64a07a7434eda560f",
   "files": {
     "ai-markers-remove/agents/openai.yaml": "sha256:e7f4c0c7cb12533b2855f83a10fc8bfa7e0109e5504d50dc2670813585f79cff",
     "ai-markers-remove/SKILL.md": "sha256:266931aa924feebf8afa414d9e350daf792ad09b2f1010cb4b222a1802011c4c",
@@ -81,7 +81,7 @@
     "social-post-copy/agents/openai.yaml": "sha256:27daf69d4bf7a2b832828e0552fb731781d518a9ff5c5cd4a16a326da6d91f5e",
     "social-post-copy/SKILL.md": "sha256:ecc0eabf87ae194622b5635416c86ae980ea539ba4402f56f54c192ea4cae089",
     "telegram-posting/agents/openai.yaml": "sha256:9b9b27e91eac886f5043a73887126c474599e2bc152f251de7fedf9588318d42",
-    "telegram-posting/SKILL.md": "sha256:98ed673c87c6cdb78ce0092879808331b074e337434e4aaebd1cf947fce781d6",
+    "telegram-posting/SKILL.md": "sha256:98cee5ab284c5d2244d0776e9df0f1eda537b20906e177bffc11030ce372f3a7",
     "video-article-writer/agents/openai.yaml": "sha256:ce6dc5ba1cc2b551fad5ae13a0072bcea2114559a6d06f83fe679dfa4878da39",
     "video-article-writer/references/transcription-workflow.md": "sha256:bdcfa671f750d5fcfb144f1fc8ecbdf402d1d710cd22a601c9047f90475d9e4b",
     "video-article-writer/SKILL.md": "sha256:fe55a7435526957f102ed5f5d5ac499cd757c2b619491205029ebf1f88df28fd",
