@@ -47,12 +47,12 @@
       "references/russian-patterns.md": "62db0207de0987f0bd6a60127247590fe81451afbd5a6768c8ae0a2c65e34401"
     },
     "lidfly-agents": {
-      "SKILL.md": "e11a1c8c1a0140618e3b77b203c05070d69339148dbad2974bd2772d421c5e5c",
+      "SKILL.md": "44667e5059a3c79204f6daed3b1656f973404a668e0a2bdd46f17186886746c6",
       "agents/openai.yaml": "87bc466a91160c0a66e564d37f3e64e12d4e8dfa40f3fc9c77fdc1fed9893d10",
       "references/decisions.md": "ce945ab243fc88394dbc7070784473b58fdb1b919d2e69776b15039b539a1356"
     },
     "lidfly-connection-doctor": {
-      "SKILL.md": "570478d54965834e65deec419cd77df0590a0eefdd3bd22b5bd08a164a66fa00",
+      "SKILL.md": "362b46cb54c8595b6b8f7cd7669fbd068b19e3537e0cad11da0d444b6e17c69d",
       "agents/openai.yaml": "0c122a44d7f8094be46f36aa15503db5698be801c1e1e2697c8aa1079ebb11ca"
     },
     "lidfly-knowledge-maintainer": {
@@ -130,15 +130,15 @@
     "vk-ads-campaign-builder": {
       "SKILL.md": "c310494b73afc0ef187af046dad64ee09383f3bd42cc1343155db6edb177b03d",
       "agents/openai.yaml": "ddc725a75e49fdd27c47f0083fcf27477e29979730eba293110083f4ed219617",
-      "references/analytics.md": "289497ee9ab0acff9858b94766e3f50d7a6c8fc3cd8a9b8658df6cb976af4629",
+      "references/analytics.md": "397f51fd4f380426aaeca970f76de53b1ac5b4610806632f0138c0e574bbcffc",
       "references/decisions.md": "9701ad14bf8e4b158697da14cf074632bd247926bd9bee7ee6f042d5c2923e4f",
       "references/goal-mode.md": "21dc0cd25b231694952362b392a95241013d88ddc4477f36261b65d1c85272b1",
       "references/lead-forms-and-formats.md": "ca2a9a873dfc80b00b141066f4057c0850f4c2b3c16b4c2590ee77a8d46408d0",
-      "references/max-messenger.md": "aaa31cdc8adc848ee86e8cda1add7876c5c710760b0e1436677aec6bad0b5750",
+      "references/max-messenger.md": "00f9d775b542a120c54b0de3fdd44b4a5d49a7ef9a14dc056c67077887ba87b9",
       "references/methodology.md": "2cfb8dcdef40735807c35249c872e4f87ac4b52eb76a3aa9b225a3c252bb41fa"
     },
     "vk-social-community": {
-      "SKILL.md": "0395ca45d4e5d22e654638c0654105592ed9aee5fc8bc839e5348b5134bd6e51",
+      "SKILL.md": "3f353f4bf971777ad49d3dbaf83fb494ebe8454618f6c5eaf8667fa08ec69e40",
       "agents/openai.yaml": "13b57a4668fb35086b24f4b4c19a131dee1edf7e2063198ebabb9d72ce1a1f4c",
       "references/shopsy.md": "619e7ee70940f31016c6c44dbca4952840daa82b04644df52e9804b69f35273d"
     },
@@ -165,7 +165,7 @@
       "agents/openai.yaml": "84bf29873c56e1c38cdd2f8b59e068c33425708c55a60d46c91e330ada1f8f48"
     },
     "yandex-metrika": {
-      "SKILL.md": "df12685b6644f5dbcd9af1a6b33a787b78ab5acc16d9542d6553e2650fca9a6c",
+      "SKILL.md": "d2fe82cf169dd4a1f2f520a03e07b2872b9af535a2787de95654c9d7907f2037",
       "agents/openai.yaml": "7d59929e5869fb198bfe623b0693326e22ace5d20d9d4c85cefdd2052b52c855",
       "references/appmetrica.md": "507c881280ad00d698468c9f5bca426509f3ef64f15200a23e49920be331e1e0"
     },

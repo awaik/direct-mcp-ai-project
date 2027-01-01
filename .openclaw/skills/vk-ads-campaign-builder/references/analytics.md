@@ -42,9 +42,11 @@ Sources: [VK help — budget optimization](https://ads.vk.ru/help/features/optim
 
 ## Reach Forecast
 
-In `vk_get_projection` `campaign_id` is the ad group ID; only the passed `targetings` are used, not the group's saved targetings. The recommended effective bid is VK's definition (at least 75 % of the audience), not an optimal budget or a CPA guarantee. A forecast is not a result.
+Use `vk_get_projection` with either the ad group ID (`campaign_id`) or `package_ids`. Supply the full `targetings` including compatible `pads` from `vk_get_package`. The group supplies package, objective, positive daily budget and bidding mode. For `package_ids` the objective comes from the package; pass `objective` when a package has several. Explicit budget, mode and objective override these values.
 
-Source: [ProjectionPrediction](https://ads.vk.com/doc/api/resource/ProjectionPrediction), live check 2026-09-27.
+Compare `budget_limit_day` of 1000 and 5000 RUB in separate calls with the same package, objective, targeting and `autobidding_mode`. Compare reach, shows, clicks and conversions against the potential audience. Check the echoed inputs, ignored fields and package verification notes. All zeros can mean incompatible pads. The forecast covers seven days. CR = conversions / clicks. VK v4 provides no recommended bid, click price or conversion price.
+
+Source: [Прогнозатор](https://ads.vk.ru/help/features/forecaster), official VK guide on moving from `/api/v3/projection.json` to `/api/v4/forecast.json`, live API check 2026-12-31.
 
 ## Bounded reports and banner details
 
