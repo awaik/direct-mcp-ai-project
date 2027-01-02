@@ -52,7 +52,7 @@
       "references/decisions.md": "ce945ab243fc88394dbc7070784473b58fdb1b919d2e69776b15039b539a1356"
     },
     "lidfly-connection-doctor": {
-      "SKILL.md": "362b46cb54c8595b6b8f7cd7669fbd068b19e3537e0cad11da0d444b6e17c69d",
+      "SKILL.md": "c6900f6b5998b1e8c4645bfb53d570ff16cb99aa4d4585e1f1f8cbcafabac460",
       "agents/openai.yaml": "0c122a44d7f8094be46f36aa15503db5698be801c1e1e2697c8aa1079ebb11ca"
     },
     "lidfly-knowledge-maintainer": {
@@ -86,7 +86,7 @@
       "agents/openai.yaml": "20f68cd794cdf3463575212a81df8145b22461c549e7243dd9e24e7b7500fc1e"
     },
     "max-posting": {
-      "SKILL.md": "81119e78a2af2602de90ef1f4cdcbb0d68168ac276b46e20f0ed7de620c43729",
+      "SKILL.md": "d4843abec136ed5fe447f53e3ac5d23112a9da6aec3179da1cf13f713119fa3c",
       "agents/openai.yaml": "af2adeeb0c469ee00751c9b6e330a12651b71cd068aeac192f8baf86456fe21f"
     },
     "mcp-v3-provider-context": {
@@ -119,7 +119,7 @@
       "agents/openai.yaml": "27daf69d4bf7a2b832828e0552fb731781d518a9ff5c5cd4a16a326da6d91f5e"
     },
     "telegram-posting": {
-      "SKILL.md": "98cee5ab284c5d2244d0776e9df0f1eda537b20906e177bffc11030ce372f3a7",
+      "SKILL.md": "64a632dae2594d2e3039c1e6a5ae015881020fa5e340fd53439a22b6aa3e6f2d",
       "agents/openai.yaml": "9b9b27e91eac886f5043a73887126c474599e2bc152f251de7fedf9588318d42"
     },
     "video-article-writer": {
@@ -128,17 +128,17 @@
       "references/transcription-workflow.md": "bdcfa671f750d5fcfb144f1fc8ecbdf402d1d710cd22a601c9047f90475d9e4b"
     },
     "vk-ads-campaign-builder": {
-      "SKILL.md": "c310494b73afc0ef187af046dad64ee09383f3bd42cc1343155db6edb177b03d",
+      "SKILL.md": "99e6f5693fd5dcf9bcebc5558c62a15aeea557bbfb1d014a0943c6ac0a832fc4",
       "agents/openai.yaml": "ddc725a75e49fdd27c47f0083fcf27477e29979730eba293110083f4ed219617",
       "references/analytics.md": "397f51fd4f380426aaeca970f76de53b1ac5b4610806632f0138c0e574bbcffc",
       "references/decisions.md": "9701ad14bf8e4b158697da14cf074632bd247926bd9bee7ee6f042d5c2923e4f",
-      "references/goal-mode.md": "21dc0cd25b231694952362b392a95241013d88ddc4477f36261b65d1c85272b1",
+      "references/goal-mode.md": "a9533023ea90c56d5d27b63b98ad4b2a919289f43ce65619364b50cd61f486d4",
       "references/lead-forms-and-formats.md": "ca2a9a873dfc80b00b141066f4057c0850f4c2b3c16b4c2590ee77a8d46408d0",
       "references/max-messenger.md": "00f9d775b542a120c54b0de3fdd44b4a5d49a7ef9a14dc056c67077887ba87b9",
-      "references/methodology.md": "2cfb8dcdef40735807c35249c872e4f87ac4b52eb76a3aa9b225a3c252bb41fa"
+      "references/methodology.md": "86cff282af4dc20ff2e2a4a86d6282a92ebcb8603a4a3b841b19396d7578cc14"
     },
     "vk-social-community": {
-      "SKILL.md": "3f353f4bf971777ad49d3dbaf83fb494ebe8454618f6c5eaf8667fa08ec69e40",
+      "SKILL.md": "45c49817a1f02f974de5a83c803ba32d57acd073772806971754c54b99410248",
       "agents/openai.yaml": "13b57a4668fb35086b24f4b4c19a131dee1edf7e2063198ebabb9d72ce1a1f4c",
       "references/shopsy.md": "619e7ee70940f31016c6c44dbca4952840daa82b04644df52e9804b69f35273d"
     },

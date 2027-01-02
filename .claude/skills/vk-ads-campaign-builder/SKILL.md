@@ -30,6 +30,8 @@ description: "Создавать, аудитить и оптимизироват
 
 Before any campaign or ad-group write, read [VK goal mode and write safety](references/goal-mode.md). It is the source of truth for `checked_packages.goal_mode`, `priced_goal`, bootstrap groups and ambiguous outcomes.
 
+In the LidFly built-in chat the server runs the matching `vk_prepare_*` while it builds the confirmation card: pass arguments straight to the create tool or `prepare_changeset`, and call `vk_prepare_*` yourself only to learn an unknown goal, format or limit. Every other client calls `vk_prepare_*` before the write.
+
 The compact legacy provider projection is [methodology](references/methodology.md).
 
 ## MAX Messenger
@@ -63,6 +65,7 @@ For a lead form or multiple image proportions in one ad, read [Lead forms and im
 - Avoid unsupported symbols in text; keep copy within VK field limits.
 - Upload images/videos only after source asset is final.
 - When generating ad creatives with `generate_ad_image`, short Russian text on the image (Cyrillic headline, badge, numbers) is supported directly in the prompt without extra quotes whenever the format or user asks for text; do not send the user to external editors for lettering, keep VK Ads banner text limits and moderation rules in mind, and do not force text onto pure photo creatives.
+- When motion sells the offer better than a still (product in use, process, before/after) and the placement accepts video, offer a short clip once per task in a live dialogue: load the `video-studio` skill via `get_skill`, show the quoted price before generation, then pass the finished clip URL to `vk_upload_video`.
 - Do not replace complete banner sections unless the schema requires it and current content has been reread.
 
 ## Workspace

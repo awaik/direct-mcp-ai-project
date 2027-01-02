@@ -8,7 +8,7 @@
 - Use `call_write_tool`.
 - Reread state and report before/after.
 - For agency/team Пространства include exact `workspace_project_id`.
-- For a new campaign, call `vk_prepare_campaign`, then pass exactly one bootstrap ad group to `vk_create_campaign`. Do not include nested `banners`.
+- For a new campaign, `vk_prepare_campaign` runs before the write (in the built-in chat the server runs it). Pass exactly one bootstrap ad group to `vk_create_campaign`. Do not include nested `banners`.
 - Always read `checked_packages.goal_mode`, `goal_catalog`, `goal_source_verified`, and `goal_source_evidence` before using `priced_goal`: `required` needs a compatible goal, `forbidden` rejects it, and `unsupported` stops before POST.
 - Match the catalog, not the group. `priced_event_type=7` and `priced_event_type=30` both read `goals.json`, which returns the `topmailru` and `mobile_install` groups in one response; VK accepts a Top@Mail.ru counter goal for `objective=site_conversions` even at event 30. `expected_goal_source` is the documented VK label for the event, not a requirement on the group. For `priced_event_type=43`, verify a `source_id=tracker.id` and `name=event.name` pair through `vk_get_inapp_events` in `remarketing/inapp_events.json`. Catalogs are not interchangeable. Each pair needs exactly one match in a complete catalog.
 - For event 43 you can also set the campaign action by name at creation. For Senler “Подписаться на рассылку” use `"priced_goal":{"miniapp_inapp_event_name":"subscribe"}`. Another owner's app can have an empty tracker catalog. Choose the action for the user's task. Unknown names carry a note. Verify the saved campaign goal.
