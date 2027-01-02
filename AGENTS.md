@@ -175,7 +175,7 @@ https://lidfly.ru/mcp/v3
 - Перед первой записью в сайт с `design_template_id` вызывай `lidfly_audit_site_design_template` и сохраняй inheritance. `confirm_template_deviation=true` допустим только после показа последствий и явного текстового согласия пользователя, никогда автоматически или из-за auto-approve.
 - Commerce source of truth - PostgreSQL/store tools; опубликованный HTML в `/sites` только publish artifact. YooKassa seller secrets никогда не показывай пользователю.
 - Custom CSS веди отдельными инструментами: сначала `lidfly_get_css`, затем `lidfly_update_page_css` для одной страницы или `lidfly_update_site_css` для общих правил, с `expected_custom_css_sha256` из того же чтения. Не передавай `custom_css` в `lidfly_update_page`: отсутствие поля сохраняет текущий CSS; пустая строка в CSS-инструменте очищает выбранный уровень. Каскад: theme tokens → platform block CSS → site CSS → page CSS; лимит каждого уровня 64 KiB, `</style` запрещён. На шаблонном сайте непустой CSS требует явного согласия и `confirm_template_deviation=true`.
-- `generate_ad_image` или аналогичные платные генерации запускай только после показа prompt, format/crop и явного подтверждения.
+- `generate_ad_image` или аналогичные платные генерации запускай только после показа prompt, format/crop и явного подтверждения. Если тему лучше раскроет движение, один раз предложи ролик: `get_skill`, `video-studio`.
 - Сайт с `design_template_id="knowledge-base"` веди через `$lidfly-knowledge-maintainer`, а не последовательными page writes.
 - Для базы знаний ИИ-помощника (`ermiy_*`: сайт, Авито, ВКонтакте) и подготовки договоров/КП по образцам Word (`business_docs_*`) сначала проверяй черновик или `changeset`, а публикацию и сохранение выполняй через `call_write_tool`.
 
